@@ -2,7 +2,7 @@
   "metric": "supply_daily",
   "unit": "BTC",
   "schema_version": 1,
-  "generated_at": "2026-11-29T15:48:14Z",
+  "generated_at": "2026-11-30T19:38:52Z",
   "series": [
     {
       "date": "2009-01-03",
@@ -32677,6 +32677,11 @@
     {
       "date": "2026-11-29",
       "value": 20117925.0,
+      "source": "blockchain_info"
+    },
+    {
+      "date": "2026-11-30",
+      "value": 20118362.0,
       "source": "blockchain_info"
     }
   ]
