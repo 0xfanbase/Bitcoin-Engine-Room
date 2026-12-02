@@ -1,38 +1,38 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-11-30T19:38:54Z",
-  "as_of": "2026-11-30",
-  "spot": 58136.0,
+  "generated_at": "2026-12-02T03:22:19Z",
+  "as_of": "2026-12-02",
+  "spot": 59703.0,
   "method": {
     "family": "power_law_ar1_conformal",
-    "a": -16.164692,
-    "b": 5.588392,
+    "a": -16.16369,
+    "b": 5.588086,
     "genesis_date": "2009-01-03",
     "fit_start_date": "2010-07-17",
     "residual_quantiles": {
-      "p10": -0.325984,
-      "p50": -0.061115,
-      "p90": 0.43638
+      "p10": -0.326065,
+      "p50": -0.061072,
+      "p90": 0.436481
     },
-    "n_residuals": 5949,
+    "n_residuals": 5950,
     "ar1": {
       "sample_days": 30,
-      "phi": 0.889223,
+      "phi": 0.889214,
       "innov_sigma": 0.138301,
       "half_life_days": 177.1,
-      "r0": -0.393807
+      "r0": -0.382832
     },
     "width": {
       "rule": "\u22644y: walk-forward conformal P10/P90 of AR1-relative log errors; 10y/30y: Idle/Redline corridor around Cruise; fan tapers 4y\u219210y",
       "conformal": {
         "30": {
           "horizon_days": 30,
-          "n_origins": 166,
+          "n_origins": 167,
           "approx_independent_windows": 168.4,
-          "offset_lo": -0.115632,
-          "offset_hi": 0.133757,
-          "width": 0.249389,
-          "err_p50": -0.021398
+          "offset_lo": -0.116963,
+          "offset_hi": 0.133503,
+          "width": 0.250466,
+          "err_p50": -0.021502
         },
         "90": {
           "horizon_days": 90,
@@ -54,36 +54,36 @@
         },
         "365": {
           "horizon_days": 365,
-          "n_origins": 155,
+          "n_origins": 156,
           "approx_independent_windows": 12.9,
-          "offset_lo": -0.52528,
-          "offset_hi": 0.418946,
-          "width": 0.944226,
-          "err_p50": -0.094048
+          "offset_lo": -0.523035,
+          "offset_hi": 0.418808,
+          "width": 0.941843,
+          "err_p50": -0.096234
         },
         "730": {
           "horizon_days": 730,
-          "n_origins": 143,
+          "n_origins": 144,
           "approx_independent_windows": 6.0,
-          "offset_lo": -0.589998,
-          "offset_hi": 0.250412,
-          "width": 0.840411,
-          "err_p50": -0.11853
+          "offset_lo": -0.583478,
+          "offset_hi": 0.250235,
+          "width": 0.833713,
+          "err_p50": -0.123695
         },
         "1461": {
           "horizon_days": 1461,
-          "n_origins": 119,
+          "n_origins": 120,
           "approx_independent_windows": 2.5,
-          "offset_lo": -0.446974,
-          "offset_hi": 0.294849,
-          "width": 0.741823,
-          "err_p50": -0.131939
+          "offset_lo": -0.455565,
+          "offset_hi": 0.288588,
+          "width": 0.744153,
+          "err_p50": -0.140798
         }
       },
       "ultra_long": {
         "source": "models.power_law.bands.outer_offsets_log10",
-        "offset_lo": -0.39519,
-        "offset_hi": 0.7194
+        "offset_lo": -0.395186,
+        "offset_hi": 0.719288
       },
       "replaced": "sqrt_years_scale_from_v2"
     },
@@ -95,16 +95,16 @@
       1461
     ],
     "closed_loop": {
-      "status": "inactive_below_min_n",
-      "n_matured_total": 2,
+      "status": "active",
+      "n_matured_total": 3,
       "pooled": {
-        "n": 2,
+        "n": 3,
         "bias_log10": 0.0,
         "widen_log10": 0.0
       },
       "note_path": "pipeline/notes/FORECAST_CLOSED_LOOP_V1.md"
     },
-    "disclaimer": "P50 mean-reverts toward Cruise via AR(1) (same family as Models short-term). P10/P90 labels apply only through 4y, where walk-forward conformal coverage is real \u2014 empirical coverage targets, NOT confidence intervals (independent windows are small). Beyond 4y this is a power-law residual ribbon, not a probability. Closed-loop is inactive (2 matured ledger calls) \u2014 there is no live recalibration. 10y/30y (and the fan from 20y through 30y) use the Models Idle/Redline corridor around Cruise as a scenario ribbon only. Live ledger freezes 30d/90d/1y/2y/4y. Educational scenario, not financial advice.",
+    "disclaimer": "P50 mean-reverts toward Cruise via AR(1) (same family as Models short-term). P10/P90 labels apply only through 4y, where walk-forward conformal coverage is real \u2014 empirical coverage targets, NOT confidence intervals (independent windows are small). Beyond 4y this is a power-law residual ribbon, not a probability. A shrunk, capped closed-loop nudge from matured ledger misses may shift \u22644y forecasts. This is still not a confidence interval. 10y/30y (and the fan from 20y through 30y) use the Models Idle/Redline corridor around Cruise as a scenario ribbon only. Live ledger freezes 30d/90d/1y/2y/4y. Educational scenario, not financial advice.",
     "note_path": "pipeline/notes/FORECAST_CALIBRATION_V3.md"
   },
   "horizons": [
@@ -112,21 +112,21 @@
       "id": "1m",
       "label": "1 month",
       "days": 30,
-      "target_date": "2026-12-30",
-      "p10": 50529.58,
-      "p50": 65944.37,
-      "p90": 89729.39,
-      "cruise": 147692.95,
-      "multiple_vs_spot_p50": 1.134,
-      "log_width": 0.2494,
-      "offset_lo": -0.115632,
-      "offset_hi": 0.133757,
-      "residual_mean": -0.350182,
-      "closed_loop_bias": 0.0,
+      "target_date": "2027-01-01",
+      "p10": 44803.51,
+      "p50": 58650.95,
+      "p90": 79758.7,
+      "cruise": 147887.77,
+      "multiple_vs_spot_p50": 0.982,
+      "log_width": 0.2505,
+      "offset_lo": -0.116963,
+      "offset_hi": 0.133503,
+      "residual_mean": -0.401657,
+      "closed_loop_bias": -0.061237,
       "closed_loop_widen": 0.0,
-      "closed_loop_source": "identity",
-      "band_source": "conformal@30d",
-      "conformal_n_origins": 166,
+      "closed_loop_source": "ledger_horizon",
+      "band_source": "conformal@30d+closed_loop",
+      "conformal_n_origins": 167,
       "conformal_indep_windows": 168.4,
       "in_live_ledger": true,
       "caveat": null,
@@ -142,21 +142,21 @@
       "id": "1y",
       "label": "1 year",
       "days": 365,
-      "target_date": "2027-11-30",
-      "p10": 46815.85,
-      "p50": 156918.06,
-      "p90": 411736.1,
-      "cruise": 195011.23,
-      "multiple_vs_spot_p50": 2.699,
-      "log_width": 0.9442,
-      "offset_lo": -0.52528,
-      "offset_hi": 0.418946,
-      "residual_mean": -0.094387,
+      "target_date": "2027-12-02",
+      "p10": 47403.29,
+      "p50": 158067.82,
+      "p90": 414621.15,
+      "cruise": 195249.38,
+      "multiple_vs_spot_p50": 2.648,
+      "log_width": 0.9418,
+      "offset_lo": -0.523035,
+      "offset_hi": 0.418808,
+      "residual_mean": -0.091746,
       "closed_loop_bias": 0.0,
       "closed_loop_widen": 0.0,
       "closed_loop_source": "identity",
       "band_source": "conformal@365d",
-      "conformal_n_origins": 155,
+      "conformal_n_origins": 156,
       "conformal_indep_windows": 12.9,
       "in_live_ledger": true,
       "caveat": null,
@@ -172,21 +172,21 @@
       "id": "2y",
       "label": "2 years",
       "days": 730,
-      "target_date": "2028-11-29",
-      "p10": 63453.51,
-      "p50": 246861.66,
-      "p90": 439405.66,
-      "cruise": 260061.47,
-      "multiple_vs_spot_p50": 4.246,
-      "log_width": 0.8404,
-      "offset_lo": -0.589998,
-      "offset_hi": 0.250412,
-      "residual_mean": -0.022622,
+      "target_date": "2028-12-01",
+      "p10": 64580.12,
+      "p50": 247500.94,
+      "p90": 440364.05,
+      "cruise": 260353.8,
+      "multiple_vs_spot_p50": 4.146,
+      "log_width": 0.8337,
+      "offset_lo": -0.583478,
+      "offset_hi": 0.250235,
+      "residual_mean": -0.021987,
       "closed_loop_bias": 0.0,
       "closed_loop_widen": 0.0,
       "closed_loop_source": "identity",
       "band_source": "conformal@730d",
-      "conformal_n_origins": 143,
+      "conformal_n_origins": 144,
       "conformal_indep_windows": 6.0,
       "in_live_ledger": true,
       "caveat": null,
@@ -202,21 +202,21 @@
       "id": "4y",
       "label": "4 years",
       "days": 1461,
-      "target_date": "2030-11-30",
-      "p10": 158248.55,
-      "p50": 442908.22,
-      "p90": 873298.56,
-      "cruise": 444230.34,
-      "multiple_vs_spot_p50": 7.618,
-      "log_width": 0.7418,
-      "offset_lo": -0.446974,
-      "offset_hi": 0.294849,
-      "residual_mean": -0.001294,
+      "target_date": "2030-12-02",
+      "p10": 155310.06,
+      "p50": 443368.24,
+      "p90": 861693.03,
+      "cruise": 444654.22,
+      "multiple_vs_spot_p50": 7.426,
+      "log_width": 0.7442,
+      "offset_lo": -0.455565,
+      "offset_hi": 0.288588,
+      "residual_mean": -0.001258,
       "closed_loop_bias": 0.0,
       "closed_loop_widen": 0.0,
       "closed_loop_source": "identity",
       "band_source": "conformal@1461d",
-      "conformal_n_origins": 119,
+      "conformal_n_origins": 120,
       "conformal_indep_windows": 2.5,
       "in_live_ledger": true,
       "caveat": null,
@@ -232,15 +232,15 @@
       "id": "10y",
       "label": "10 years",
       "days": 3652,
-      "target_date": "2036-11-29",
-      "p10": 691580.67,
-      "p50": 1718038.33,
-      "p90": 9003945.31,
-      "cruise": 1718038.33,
-      "multiple_vs_spot_p50": 29.552,
-      "log_width": 1.1146,
-      "offset_lo": -0.39519,
-      "offset_hi": 0.7194,
+      "target_date": "2036-12-01",
+      "p10": 691987.91,
+      "p50": 1719034.16,
+      "p90": 9006841.2,
+      "cruise": 1719034.16,
+      "multiple_vs_spot_p50": 28.793,
+      "log_width": 1.1145,
+      "offset_lo": -0.395186,
+      "offset_hi": 0.719288,
       "residual_mean": 0.0,
       "closed_loop_bias": 0.0,
       "closed_loop_widen": 0.0,
@@ -257,24 +257,24 @@
         "kind": "corridor"
       },
       "coverage_earned": false,
-      "idle": 691580.67,
-      "redline": 9003945.31,
-      "cagr_to_idle": 0.281,
-      "cagr_to_cruise": 0.4031
+      "idle": 691987.91,
+      "redline": 9006841.2,
+      "cagr_to_idle": 0.2777,
+      "cagr_to_cruise": 0.3994
     },
     {
       "id": "30y",
       "label": "30 years",
       "days": 10957,
-      "target_date": "2056-11-29",
-      "p10": 14173000.19,
-      "p50": 35208846.15,
-      "p90": 184523546.4,
-      "cruise": 35208846.15,
-      "multiple_vs_spot_p50": 605.629,
-      "log_width": 1.1146,
-      "offset_lo": -0.39519,
-      "offset_hi": 0.7194,
+      "target_date": "2056-12-01",
+      "p10": 14172512.05,
+      "p50": 35207309.23,
+      "p90": 184467913.19,
+      "cruise": 35207309.23,
+      "multiple_vs_spot_p50": 589.708,
+      "log_width": 1.1145,
+      "offset_lo": -0.395186,
+      "offset_hi": 0.719288,
       "residual_mean": 0.0,
       "closed_loop_bias": 0.0,
       "closed_loop_widen": 0.0,
@@ -291,17 +291,13 @@
         "kind": "corridor"
       },
       "coverage_earned": false,
-      "idle": 14173000.19,
-      "redline": 184523546.4,
-      "cagr_to_idle": 0.2011,
-      "cagr_to_cruise": 0.2381
+      "idle": 14172512.05,
+      "redline": 184467913.19,
+      "cagr_to_idle": 0.2,
+      "cagr_to_cruise": 0.237
     }
   ],
   "history": [
-    {
-      "date": "2018-12-02",
-      "price": 4188.09
-    },
     {
       "date": "2018-12-09",
       "price": 3453.66
@@ -1971,18 +1967,18 @@
       "price": 59955.0
     },
     {
-      "date": "2026-11-30",
-      "price": 58136.0
+      "date": "2026-12-02",
+      "price": 59703.0
     }
   ],
   "fan": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "days": 0,
-      "p10": 54392.27,
-      "p50": 58136.0,
-      "p90": 62789.12,
-      "cruise": 143963.42,
+      "p10": 55815.58,
+      "p50": 59703.0,
+      "p90": 64472.11,
+      "cruise": 144154.65,
       "band_source": "asof_tight",
       "band_labels": {
         "low": "P10",
@@ -1992,12 +1988,12 @@
       }
     },
     {
-      "date": "2026-12-30",
+      "date": "2027-01-01",
       "days": 30,
-      "p10": 50529.58,
-      "p50": 65944.37,
-      "p90": 89729.39,
-      "cruise": 147692.95,
+      "p10": 44803.51,
+      "p50": 58650.95,
+      "p90": 79758.7,
+      "cruise": 147887.77,
       "band_source": "conformal@30d",
       "band_labels": {
         "low": "P10",
@@ -2007,12 +2003,12 @@
       }
     },
     {
-      "date": "2027-01-30",
+      "date": "2027-02-01",
       "days": 61,
-      "p10": 46827.56,
-      "p50": 74235.38,
-      "p90": 123860.58,
-      "cruise": 151629.77,
+      "p10": 45453.64,
+      "p50": 72135.55,
+      "p90": 120332.13,
+      "cruise": 151828.35,
       "band_source": "conformal_interp_30_90",
       "band_labels": {
         "low": "P10",
@@ -2022,12 +2018,12 @@
       }
     },
     {
-      "date": "2027-03-01",
+      "date": "2027-03-03",
       "days": 91,
-      "p10": 46547.9,
-      "p50": 82409.33,
-      "p90": 154286.14,
-      "cruise": 155521.22,
+      "p10": 47441.48,
+      "p50": 83991.34,
+      "p90": 157247.97,
+      "cruise": 155723.49,
       "band_source": "conformal_interp_90_180",
       "band_labels": {
         "low": "P10",
@@ -2037,12 +2033,12 @@
       }
     },
     {
-      "date": "2027-04-01",
+      "date": "2027-04-03",
       "days": 122,
-      "p10": 46391.98,
-      "p50": 90951.13,
-      "p90": 186510.53,
-      "cruise": 159628.16,
+      "p10": 47186.77,
+      "p50": 92509.31,
+      "p90": 189705.83,
+      "cruise": 159834.29,
       "band_source": "conformal_interp_90_180",
       "band_labels": {
         "low": "P10",
@@ -2052,12 +2048,12 @@
       }
     },
     {
-      "date": "2027-05-01",
+      "date": "2027-05-03",
       "days": 152,
-      "p10": 46902.48,
-      "p50": 99260.36,
-      "p90": 217935.54,
-      "cruise": 163686.99,
+      "p10": 47622.92,
+      "p50": 100785.04,
+      "p90": 221283.12,
+      "cruise": 163896.9,
       "band_source": "conformal_interp_90_180",
       "band_labels": {
         "low": "P10",
@@ -2067,12 +2063,12 @@
       }
     },
     {
-      "date": "2027-06-01",
+      "date": "2027-06-03",
       "days": 183,
-      "p10": 47601.14,
-      "p50": 107848.07,
-      "p90": 250292.43,
-      "cruise": 167969.75,
+      "p10": 48260.86,
+      "p50": 109329.57,
+      "p90": 253728.78,
+      "cruise": 168183.62,
       "band_source": "conformal_interp_180_365",
       "band_labels": {
         "low": "P10",
@@ -2082,12 +2078,12 @@
       }
     },
     {
-      "date": "2027-07-01",
+      "date": "2027-07-03",
       "days": 213,
-      "p10": 47026.33,
-      "p50": 116127.21,
-      "p90": 276879.71,
-      "cruise": 172201.53,
+      "p10": 47665.42,
+      "p50": 117560.59,
+      "p90": 280276.09,
+      "cruise": 172419.28,
       "band_source": "conformal_interp_180_365",
       "band_labels": {
         "low": "P10",
@@ -2097,12 +2093,12 @@
       }
     },
     {
-      "date": "2027-08-01",
+      "date": "2027-08-03",
       "days": 244,
-      "p10": 46723.14,
-      "p50": 124623.07,
-      "p90": 304401.91,
-      "cruise": 176665.93,
+      "p10": 47345.35,
+      "p50": 126002.08,
+      "p90": 307728.17,
+      "cruise": 176887.74,
       "band_source": "conformal_interp_180_365",
       "band_labels": {
         "low": "P10",
@@ -2112,12 +2108,12 @@
       }
     },
     {
-      "date": "2027-08-31",
+      "date": "2027-09-02",
       "days": 274,
-      "p10": 46608.24,
-      "p50": 132768.86,
-      "p90": 331054.2,
-      "cruise": 181076.38,
+      "p10": 47217.69,
+      "p50": 134092.31,
+      "p90": 334291.04,
+      "cruise": 181302.16,
       "band_source": "conformal_interp_180_365",
       "band_labels": {
         "low": "P10",
@@ -2127,12 +2123,12 @@
       }
     },
     {
-      "date": "2027-09-30",
+      "date": "2027-10-02",
       "days": 304,
-      "p10": 46607.7,
-      "p50": 140827.4,
-      "p90": 357694.87,
-      "cruise": 185576.82,
+      "p10": 47207.36,
+      "p50": 142093.73,
+      "p90": 360826.29,
+      "cruise": 185806.63,
       "band_source": "conformal_interp_180_365",
       "band_labels": {
         "low": "P10",
@@ -2142,12 +2138,12 @@
       }
     },
     {
-      "date": "2027-10-31",
+      "date": "2027-11-02",
       "days": 335,
-      "p10": 46686.99,
-      "p50": 149055.12,
-      "p90": 385185.88,
-      "cruise": 190323.35,
+      "p10": 47279.26,
+      "p50": 150261.97,
+      "p90": 388196.18,
+      "cruise": 190557.38,
       "band_source": "conformal_interp_180_365",
       "band_labels": {
         "low": "P10",
@@ -2157,12 +2153,12 @@
       }
     },
     {
-      "date": "2027-11-30",
+      "date": "2027-12-02",
       "days": 365,
-      "p10": 46815.85,
-      "p50": 156918.06,
-      "p90": 411736.1,
-      "cruise": 195011.23,
+      "p10": 47403.29,
+      "p50": 158067.82,
+      "p90": 414621.15,
+      "cruise": 195249.38,
       "band_source": "conformal@365d",
       "band_labels": {
         "low": "P10",
@@ -2172,12 +2168,12 @@
       }
     },
     {
-      "date": "2027-12-31",
+      "date": "2028-01-02",
       "days": 396,
-      "p10": 48354.54,
-      "p50": 164940.9,
-      "p90": 413479.6,
-      "cruise": 199954.54,
+      "p10": 48983.62,
+      "p50": 166032.92,
+      "p90": 416080.5,
+      "cruise": 200197.01,
       "band_source": "conformal_interp_365_730",
       "band_labels": {
         "low": "P10",
@@ -2187,12 +2183,12 @@
       }
     },
     {
-      "date": "2028-01-30",
+      "date": "2028-02-01",
       "days": 426,
-      "p10": 49814.43,
-      "p50": 172609.41,
-      "p90": 415369.54,
-      "cruise": 204835.9,
+      "p10": 50484.38,
+      "p50": 173647.38,
+      "p90": 417726.2,
+      "cruise": 205082.6,
       "band_source": "conformal_interp_365_730",
       "band_labels": {
         "low": "P10",
@@ -2202,12 +2198,12 @@
       }
     },
     {
-      "date": "2028-03-01",
+      "date": "2028-03-03",
       "days": 457,
-      "p10": 51294.03,
-      "p50": 180440.8,
-      "p90": 417470.27,
-      "cruise": 209982.33,
+      "p10": 52006.92,
+      "p50": 181425.22,
+      "p90": 419602.26,
+      "cruise": 210233.44,
       "band_source": "conformal_interp_365_730",
       "band_labels": {
         "low": "P10",
@@ -2217,12 +2213,12 @@
       }
     },
     {
-      "date": "2028-03-31",
+      "date": "2028-04-02",
       "days": 487,
-      "p10": 52699.75,
-      "p50": 187937.26,
-      "p90": 419608.7,
-      "cruise": 215063.36,
+      "p10": 53454.92,
+      "p50": 188872.42,
+      "p90": 421546.91,
+      "cruise": 215318.8,
       "band_source": "conformal_interp_365_730",
       "band_labels": {
         "low": "P10",
@@ -2232,12 +2228,12 @@
       }
     },
     {
-      "date": "2028-04-30",
+      "date": "2028-05-02",
       "days": 517,
-      "p10": 54082.03,
-      "p50": 195361.39,
-      "p90": 421828.13,
-      "cruise": 220244.91,
+      "p10": 54880.25,
+      "p50": 196250.0,
+      "p90": 423593.09,
+      "cruise": 220504.72,
       "band_source": "conformal_interp_365_730",
       "band_labels": {
         "low": "P10",
@@ -2247,12 +2243,12 @@
       }
     },
     {
-      "date": "2028-05-31",
+      "date": "2028-06-02",
       "days": 548,
-      "p10": 55488.46,
-      "p50": 202967.02,
-      "p90": 424192.95,
-      "cruise": 225706.41,
+      "p10": 56331.98,
+      "p50": 203810.49,
+      "p90": 425798.03,
+      "cruise": 225970.8,
       "band_source": "conformal_interp_365_730",
       "band_labels": {
         "low": "P10",
@@ -2262,12 +2258,12 @@
       }
     },
     {
-      "date": "2028-06-30",
+      "date": "2028-07-02",
       "days": 578,
-      "p10": 56831.06,
-      "p50": 210273.72,
-      "p90": 426543.96,
-      "cruise": 231097.12,
+      "p10": 57719.24,
+      "p50": 211076.45,
+      "p90": 428010.79,
+      "cruise": 231365.99,
       "band_source": "conformal_interp_365_730",
       "band_labels": {
         "low": "P10",
@@ -2277,12 +2273,12 @@
       }
     },
     {
-      "date": "2028-07-31",
+      "date": "2028-08-02",
       "days": 609,
-      "p10": 58202.31,
-      "p50": 217779.71,
-      "p90": 429035.61,
-      "cruise": 236778.13,
+      "p10": 59137.47,
+      "p50": 218543.37,
+      "p90": 430374.72,
+      "cruise": 237051.68,
       "band_source": "conformal_interp_365_730",
       "band_labels": {
         "low": "P10",
@@ -2292,12 +2288,12 @@
       }
     },
     {
-      "date": "2028-08-30",
+      "date": "2028-09-01",
       "days": 639,
-      "p10": 59516.55,
-      "p50": 225011.48,
-      "p90": 431507.93,
-      "cruise": 242384.56,
+      "p10": 60497.98,
+      "p50": 225740.21,
+      "p90": 432736.49,
+      "cruise": 242662.69,
       "band_source": "conformal_interp_365_730",
       "band_labels": {
         "low": "P10",
@@ -2307,12 +2303,12 @@
       }
     },
     {
-      "date": "2028-09-30",
+      "date": "2028-10-02",
       "days": 670,
-      "p10": 60864.29,
-      "p50": 232462.35,
-      "p90": 434128.45,
-      "cruise": 248291.91,
+      "p10": 61894.36,
+      "p50": 233157.9,
+      "p90": 435254.8,
+      "cruise": 248574.83,
       "band_source": "conformal_interp_365_730",
       "band_labels": {
         "low": "P10",
@@ -2322,12 +2318,12 @@
       }
     },
     {
-      "date": "2028-10-30",
+      "date": "2028-11-01",
       "days": 700,
-      "p10": 62161.24,
-      "p50": 239662.19,
-      "p90": 436731.81,
-      "cruise": 254120.75,
+      "p10": 63239.19,
+      "p50": 240328.32,
+      "p90": 437769.63,
+      "cruise": 254408.35,
       "band_source": "conformal_interp_365_730",
       "band_labels": {
         "low": "P10",
@@ -2337,12 +2333,12 @@
       }
     },
     {
-      "date": "2028-11-29",
+      "date": "2028-12-01",
       "days": 730,
-      "p10": 63453.51,
-      "p50": 246861.66,
-      "p90": 439405.66,
-      "cruise": 260061.47,
+      "p10": 64580.12,
+      "p50": 247500.94,
+      "p90": 440364.05,
+      "cruise": 260353.8,
       "band_source": "conformal@730d",
       "band_labels": {
         "low": "P10",
@@ -2352,12 +2348,12 @@
       }
     },
     {
-      "date": "2028-12-30",
+      "date": "2029-01-01",
       "days": 761,
-      "p10": 66671.5,
-      "p50": 254311.07,
-      "p90": 455450.16,
-      "cruise": 266319.53,
+      "p10": 67702.06,
+      "p50": 254925.15,
+      "p90": 455980.83,
+      "cruise": 266616.81,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2367,12 +2363,12 @@
       }
     },
     {
-      "date": "2029-01-29",
+      "date": "2029-01-31",
       "days": 791,
-      "p10": 69836.48,
-      "p50": 261539.45,
-      "p90": 471073.96,
-      "cruise": 272492.91,
+      "p10": 70767.92,
+      "p50": 262131.46,
+      "p90": 471183.77,
+      "cruise": 272795.04,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2382,12 +2378,12 @@
       }
     },
     {
-      "date": "2029-03-01",
+      "date": "2029-03-03",
       "days": 822,
-      "p10": 73161.69,
-      "p50": 269038.34,
-      "p90": 487335.61,
-      "cruise": 278995.03,
+      "p10": 73984.4,
+      "p50": 269609.82,
+      "p90": 487003.27,
+      "cruise": 279302.21,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2397,12 +2393,12 @@
       }
     },
     {
-      "date": "2029-03-31",
+      "date": "2029-04-02",
       "days": 852,
-      "p10": 76434.8,
-      "p50": 276332.78,
-      "p90": 503201.79,
-      "cruise": 285408.15,
+      "p10": 77146.22,
+      "p50": 276886.45,
+      "p90": 502434.37,
+      "cruise": 285720.28,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2412,12 +2408,12 @@
       }
     },
     {
-      "date": "2029-05-01",
+      "date": "2029-05-03",
       "days": 883,
-      "p10": 79876.4,
-      "p50": 283917.86,
-      "p90": 519746.28,
-      "cruise": 292161.71,
+      "p10": 80466.55,
+      "p50": 284455.12,
+      "p90": 518521.67,
+      "cruise": 292479.0,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2427,12 +2423,12 @@
       }
     },
     {
-      "date": "2029-05-31",
+      "date": "2029-06-02",
       "days": 913,
-      "p10": 83266.75,
-      "p50": 291312.23,
-      "p90": 535916.59,
-      "cruise": 298821.79,
+      "p10": 83733.47,
+      "p50": 291835.38,
+      "p90": 534241.9,
+      "cruise": 299144.13,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2442,12 +2438,12 @@
       }
     },
     {
-      "date": "2029-07-01",
+      "date": "2029-07-03",
       "days": 944,
-      "p10": 86834.32,
-      "p50": 299016.77,
-      "p90": 552805.73,
-      "cruise": 305834.32,
+      "p10": 87167.17,
+      "p50": 299527.07,
+      "p90": 550657.81,
+      "cruise": 306161.94,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2457,12 +2453,12 @@
       }
     },
     {
-      "date": "2029-07-31",
+      "date": "2029-08-02",
       "days": 974,
-      "p10": 90351.29,
-      "p50": 306541.64,
-      "p90": 569337.96,
-      "cruise": 312748.73,
+      "p10": 90548.44,
+      "p50": 307041.05,
+      "p90": 566723.88,
+      "cruise": 313081.51,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2472,12 +2468,12 @@
       }
     },
     {
-      "date": "2029-08-30",
+      "date": "2029-09-01",
       "days": 1004,
-      "p10": 93934.0,
-      "p50": 314140.95,
-      "p90": 586068.16,
-      "cruise": 319790.98,
+      "p10": 93989.33,
+      "p50": 314630.88,
+      "p90": 582979.53,
+      "cruise": 320128.96,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2487,12 +2483,12 @@
       }
     },
     {
-      "date": "2029-09-30",
+      "date": "2029-10-02",
       "days": 1035,
-      "p10": 97707.63,
-      "p50": 322078.5,
-      "p90": 603577.3,
-      "cruise": 327204.22,
+      "p10": 97609.9,
+      "p50": 322559.99,
+      "p90": 599989.15,
+      "cruise": 327547.64,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2502,12 +2498,12 @@
       }
     },
     {
-      "date": "2029-10-30",
+      "date": "2029-11-01",
       "days": 1065,
-      "p10": 101431.07,
-      "p50": 329848.33,
-      "p90": 620748.17,
-      "cruise": 334512.09,
+      "p10": 101178.85,
+      "p50": 330322.87,
+      "p90": 616667.41,
+      "cruise": 334860.83,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2517,12 +2513,12 @@
       }
     },
     {
-      "date": "2029-11-30",
+      "date": "2029-12-02",
       "days": 1096,
-      "p10": 105355.02,
-      "p50": 337974.51,
-      "p90": 638737.98,
-      "cruise": 342203.81,
+      "p10": 104936.45,
+      "p50": 338443.05,
+      "p90": 634138.3,
+      "cruise": 342558.1,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2532,12 +2528,12 @@
       }
     },
     {
-      "date": "2029-12-30",
+      "date": "2030-01-01",
       "days": 1126,
-      "p10": 109228.65,
-      "p50": 345938.34,
-      "p90": 656397.62,
-      "cruise": 349785.09,
+      "p10": 108642.49,
+      "p50": 346402.1,
+      "p90": 651285.81,
+      "cruise": 350144.8,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2547,12 +2543,12 @@
       }
     },
     {
-      "date": "2030-01-30",
+      "date": "2030-02-01",
       "days": 1157,
-      "p10": 113312.63,
-      "p50": 354276.23,
-      "p90": 674916.01,
-      "cruise": 357763.4,
+      "p10": 112546.36,
+      "p50": 354736.04,
+      "p90": 669264.33,
+      "cruise": 358128.77,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2562,12 +2558,12 @@
       }
     },
     {
-      "date": "2030-03-01",
+      "date": "2030-03-03",
       "days": 1187,
-      "p10": 117345.8,
-      "p50": 362455.27,
-      "p90": 693109.14,
-      "cruise": 365626.01,
+      "p10": 116398.38,
+      "p50": 362912.14,
+      "p90": 686924.31,
+      "cruise": 365996.91,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2577,12 +2573,12 @@
       }
     },
     {
-      "date": "2030-04-01",
+      "date": "2030-04-03",
       "days": 1218,
-      "p10": 121599.44,
-      "p50": 371025.74,
-      "p90": 712200.72,
-      "cruise": 373899.19,
+      "p10": 120457.62,
+      "p50": 371480.4,
+      "p90": 705453.51,
+      "cruise": 374275.87,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2592,12 +2588,12 @@
       }
     },
     {
-      "date": "2030-05-01",
+      "date": "2030-05-03",
       "days": 1248,
-      "p10": 125801.42,
-      "p50": 379439.27,
-      "p90": 730969.1,
-      "cruise": 382051.23,
+      "p10": 124464.34,
+      "p50": 379892.55,
+      "p90": 723666.18,
+      "cruise": 382433.55,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2607,12 +2603,12 @@
       }
     },
     {
-      "date": "2030-05-31",
+      "date": "2030-06-02",
       "days": 1278,
-      "p10": 130089.8,
-      "p50": 387974.69,
-      "p90": 750034.91,
-      "cruise": 390348.64,
+      "p10": 128550.3,
+      "p50": 388427.25,
+      "p90": 742164.62,
+      "cruise": 390736.65,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2622,12 +2618,12 @@
       }
     },
     {
-      "date": "2030-07-01",
+      "date": "2030-07-03",
       "days": 1309,
-      "p10": 134614.23,
-      "p50": 396926.99,
-      "p90": 770058.5,
-      "cruise": 399077.5,
+      "p10": 132857.89,
+      "p50": 397379.47,
+      "p90": 761589.28,
+      "cruise": 399471.44,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2637,12 +2633,12 @@
       }
     },
     {
-      "date": "2030-07-31",
+      "date": "2030-08-02",
       "days": 1339,
-      "p10": 139085.09,
-      "p50": 405722.67,
-      "p90": 789757.22,
-      "cruise": 407676.73,
+      "p10": 137111.31,
+      "p50": 406175.65,
+      "p90": 780695.77,
+      "cruise": 408076.48,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2652,12 +2648,12 @@
       }
     },
     {
-      "date": "2030-08-31",
+      "date": "2030-09-02",
       "days": 1370,
-      "p10": 143802.79,
-      "p50": 414952.15,
-      "p90": 810453.71,
-      "cruise": 416721.85,
+      "p10": 141596.29,
+      "p50": 415406.2,
+      "p90": 800766.85,
+      "cruise": 417127.65,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2667,12 +2663,12 @@
       }
     },
     {
-      "date": "2030-09-30",
+      "date": "2030-10-02",
       "days": 1400,
-      "p10": 148465.21,
-      "p50": 424023.76,
-      "p90": 830821.47,
-      "cruise": 425631.44,
+      "p10": 146025.57,
+      "p50": 424479.33,
+      "p90": 820515.98,
+      "cruise": 426043.14,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2682,12 +2678,12 @@
       }
     },
     {
-      "date": "2030-10-31",
+      "date": "2030-11-02",
       "days": 1431,
-      "p10": 153385.53,
-      "p50": 433546.05,
-      "p90": 852227.29,
-      "cruise": 435001.72,
+      "p10": 150696.59,
+      "p50": 434003.67,
+      "p90": 841268.32,
+      "cruise": 435419.58,
       "band_source": "conformal_interp_730_1461",
       "band_labels": {
         "low": "P10",
@@ -2697,12 +2693,12 @@
       }
     },
     {
-      "date": "2030-11-30",
+      "date": "2030-12-02",
       "days": 1461,
-      "p10": 158248.55,
-      "p50": 442908.22,
-      "p90": 873298.56,
-      "cruise": 444230.34,
+      "p10": 155310.06,
+      "p50": 443368.24,
+      "p90": 861693.03,
+      "cruise": 444654.22,
       "band_source": "conformal@1461d",
       "band_labels": {
         "low": "P10",
@@ -2712,12 +2708,12 @@
       }
     },
     {
-      "date": "2030-12-30",
+      "date": "2031-01-01",
       "days": 1491,
-      "p10": 162074.67,
-      "p50": 452418.41,
-      "p90": 911608.59,
-      "cruise": 453619.11,
+      "p10": 159132.49,
+      "p50": 452881.2,
+      "p90": 899762.43,
+      "cruise": 454049.06,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2725,16 +2721,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 162074.67,
-      "redline": 911608.59
+      "idle": 159132.49,
+      "redline": 899762.43
     },
     {
-      "date": "2031-01-30",
+      "date": "2031-02-01",
       "days": 1522,
-      "p10": 166096.37,
-      "p50": 462404.55,
-      "p90": 952415.17,
-      "cruise": 463491.38,
+      "p10": 163151.23,
+      "p50": 462870.57,
+      "p90": 940323.56,
+      "cruise": 463927.66,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2742,16 +2738,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 166096.37,
-      "redline": 952415.17
+      "idle": 163151.23,
+      "redline": 940323.56
     },
     {
-      "date": "2031-03-01",
+      "date": "2031-03-03",
       "days": 1552,
-      "p10": 170055.58,
-      "p50": 472225.64,
-      "p90": 993113.91,
-      "cruise": 473212.47,
+      "p10": 167108.41,
+      "p50": 472695.13,
+      "p90": 980788.07,
+      "cruise": 473654.93,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2759,16 +2755,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 170055.58,
-      "redline": 993113.91
+      "idle": 167108.41,
+      "redline": 980788.07
     },
     {
-      "date": "2031-04-01",
+      "date": "2031-04-03",
       "days": 1583,
-      "p10": 174217.72,
-      "p50": 482539.77,
-      "p90": 1036448.1,
-      "cruise": 483432.84,
+      "p10": 171269.32,
+      "p50": 483013.15,
+      "p90": 1023883.83,
+      "cruise": 483881.74,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2776,16 +2772,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 174217.72,
-      "redline": 1036448.1
+      "idle": 171269.32,
+      "redline": 1023883.83
     },
     {
-      "date": "2031-05-01",
+      "date": "2031-05-03",
       "days": 1613,
-      "p10": 178315.62,
-      "p50": 492684.64,
-      "p90": 1079651.17,
-      "cruise": 493495.39,
+      "p10": 175366.88,
+      "p50": 493162.06,
+      "p90": 1066859.89,
+      "cruise": 493950.58,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2793,16 +2789,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 178315.62,
-      "redline": 1079651.17
+      "idle": 175366.88,
+      "redline": 1066859.89
     },
     {
-      "date": "2031-06-01",
+      "date": "2031-06-03",
       "days": 1644,
-      "p10": 182623.92,
-      "p50": 503339.81,
-      "p90": 1125634.34,
-      "cruise": 504073.39,
+      "p10": 179675.7,
+      "p50": 503821.67,
+      "p90": 1112612.58,
+      "cruise": 504535.13,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2810,16 +2806,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 182623.92,
-      "redline": 1125634.34
+      "idle": 179675.7,
+      "redline": 1112612.58
     },
     {
-      "date": "2031-07-01",
+      "date": "2031-07-03",
       "days": 1674,
-      "p10": 186865.99,
-      "p50": 513820.86,
-      "p90": 1171461.1,
-      "cruise": 514486.71,
+      "p10": 183919.16,
+      "p50": 514307.28,
+      "p90": 1158220.49,
+      "cruise": 514954.84,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2827,16 +2823,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 186865.99,
-      "redline": 1171461.1
+      "idle": 183919.16,
+      "redline": 1158220.49
     },
     {
-      "date": "2031-07-31",
+      "date": "2031-08-02",
       "days": 1704,
-      "p10": 191180.93,
-      "p50": 524471.69,
-      "p90": 1218623.13,
-      "cruise": 525076.01,
+      "p10": 188236.37,
+      "p50": 524962.88,
+      "p90": 1205168.04,
+      "cruise": 525550.59,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2844,16 +2840,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 191180.93,
-      "redline": 1218623.13
+      "idle": 188236.37,
+      "redline": 1205168.04
     },
     {
-      "date": "2031-08-31",
+      "date": "2031-09-02",
       "days": 1735,
-      "p10": 195717.63,
-      "p50": 535658.97,
-      "p90": 1268792.14,
-      "cruise": 536205.62,
+      "p10": 192776.34,
+      "p50": 536155.29,
+      "p90": 1255120.3,
+      "cruise": 536686.92,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2861,16 +2857,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 195717.63,
-      "redline": 1268792.14
+      "idle": 192776.34,
+      "redline": 1255120.3
     },
     {
-      "date": "2031-09-30",
+      "date": "2031-10-02",
       "days": 1765,
-      "p10": 200184.72,
-      "p50": 546663.86,
-      "p90": 1318763.0,
-      "cruise": 547159.91,
+      "p10": 197247.52,
+      "p50": 547165.35,
+      "p90": 1304886.4,
+      "cruise": 547647.77,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2878,16 +2874,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 200184.72,
-      "redline": 1318763.0
+      "idle": 197247.52,
+      "redline": 1304886.4
     },
     {
-      "date": "2031-10-31",
+      "date": "2031-11-02",
       "days": 1796,
-      "p10": 204881.37,
-      "p50": 558223.06,
-      "p90": 1371900.62,
-      "cruise": 558671.71,
+      "p10": 201949.38,
+      "p50": 558730.09,
+      "p90": 1357817.87,
+      "cruise": 559166.39,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2895,16 +2891,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 204881.37,
-      "redline": 1371900.62
+      "idle": 201949.38,
+      "redline": 1357817.87
     },
     {
-      "date": "2031-11-30",
+      "date": "2031-12-02",
       "days": 1826,
-      "p10": 209505.89,
-      "p50": 569593.7,
-      "p90": 1424809.33,
-      "cruise": 570000.75,
+      "p10": 206579.88,
+      "p50": 570106.25,
+      "p90": 1410532.65,
+      "cruise": 570502.1,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2912,16 +2908,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 209505.89,
-      "redline": 1424809.33
+      "idle": 206579.88,
+      "redline": 1410532.65
     },
     {
-      "date": "2031-12-31",
+      "date": "2032-01-02",
       "days": 1857,
-      "p10": 214367.93,
-      "p50": 581536.82,
-      "p90": 1481050.94,
-      "cruise": 581904.91,
+      "p10": 211449.13,
+      "p50": 582055.24,
+      "p90": 1466579.95,
+      "cruise": 582413.2,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2929,16 +2925,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 214367.93,
-      "redline": 1481050.94
+      "idle": 211449.13,
+      "redline": 1466579.95
     },
     {
-      "date": "2032-01-30",
+      "date": "2032-02-01",
       "days": 1887,
-      "p10": 219155.13,
-      "p50": 593284.75,
-      "p90": 1537030.56,
-      "cruise": 593618.67,
+      "p10": 216244.3,
+      "p50": 593809.01,
+      "p90": 1522377.71,
+      "cruise": 594133.73,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2946,16 +2942,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 219155.13,
-      "redline": 1537030.56
+      "idle": 216244.3,
+      "redline": 1522377.71
     },
     {
-      "date": "2032-03-01",
+      "date": "2032-03-03",
       "days": 1918,
-      "p10": 224187.98,
-      "p50": 605623.67,
-      "p90": 1596515.79,
-      "cruise": 605925.58,
+      "p10": 221286.46,
+      "p50": 606154.1,
+      "p90": 1581681.77,
+      "cruise": 606447.68,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2963,16 +2959,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 224187.98,
-      "redline": 1596515.79
+      "idle": 221286.46,
+      "redline": 1581681.77
     },
     {
-      "date": "2032-03-31",
+      "date": "2032-04-02",
       "days": 1948,
-      "p10": 229143.09,
-      "p50": 617760.36,
-      "p90": 1655703.53,
-      "cruise": 618034.19,
+      "p10": 226251.63,
+      "p50": 618296.89,
+      "p90": 1640701.05,
+      "cruise": 618563.17,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2980,16 +2976,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 229143.09,
-      "redline": 1655703.53
+      "idle": 226251.63,
+      "redline": 1640701.05
     },
     {
-      "date": "2032-04-30",
+      "date": "2032-05-02",
       "days": 1978,
-      "p10": 234182.71,
-      "p50": 630092.42,
-      "p90": 1716520.67,
-      "cruise": 630340.77,
+      "p10": 231302.36,
+      "p50": 630635.18,
+      "p90": 1701356.82,
+      "cruise": 630876.68,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -2997,16 +2993,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 234182.71,
-      "redline": 1716520.67
+      "idle": 231302.36,
+      "redline": 1701356.82
     },
     {
-      "date": "2032-05-31",
+      "date": "2032-06-02",
       "days": 2009,
-      "p10": 239480.45,
-      "p50": 643043.73,
-      "p90": 1781113.72,
-      "cruise": 643268.23,
+      "p10": 236612.73,
+      "p50": 643593.05,
+      "p90": 1765790.95,
+      "cruise": 643811.35,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3014,16 +3010,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 239480.45,
-      "redline": 1781113.72
+      "idle": 236612.73,
+      "redline": 1765790.95
     },
     {
-      "date": "2032-06-30",
+      "date": "2032-07-02",
       "days": 2039,
-      "p10": 244695.83,
-      "p50": 655781.57,
-      "p90": 1845351.64,
-      "cruise": 655985.15,
+      "p10": 241841.45,
+      "p50": 656337.35,
+      "p90": 1829883.04,
+      "cruise": 656535.3,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3031,16 +3027,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 244695.83,
-      "redline": 1845351.64
+      "idle": 241841.45,
+      "redline": 1829883.04
     },
     {
-      "date": "2032-07-31",
+      "date": "2032-08-02",
       "days": 2070,
-      "p10": 250177.93,
-      "p50": 669158.09,
-      "p90": 1913555.42,
-      "cruise": 669342.08,
+      "p10": 247338.52,
+      "p50": 669720.65,
+      "p90": 1897944.73,
+      "cruise": 669899.55,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3048,16 +3044,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 250177.93,
-      "redline": 1913555.42
+      "idle": 247338.52,
+      "redline": 1897944.73
     },
     {
-      "date": "2032-08-30",
+      "date": "2032-09-01",
       "days": 2100,
-      "p10": 255574.36,
-      "p50": 682313.14,
-      "p90": 1981362.19,
-      "cruise": 682479.96,
+      "p10": 252750.63,
+      "p50": 682882.36,
+      "p90": 1965622.74,
+      "cruise": 683044.57,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3065,16 +3061,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 255574.36,
-      "redline": 1981362.19
+      "idle": 252750.63,
+      "redline": 1965622.74
     },
     {
-      "date": "2032-09-30",
+      "date": "2032-10-02",
       "days": 2131,
-      "p10": 261246.29,
-      "p50": 696126.7,
-      "p90": 2053332.04,
-      "cruise": 696277.46,
+      "p10": 258440.01,
+      "p50": 696702.91,
+      "p90": 2037468.98,
+      "cruise": 696849.5,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3082,16 +3078,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 261246.29,
-      "redline": 2053332.04
+      "idle": 258440.01,
+      "redline": 2037468.98
     },
     {
-      "date": "2032-10-30",
+      "date": "2032-11-01",
       "days": 2161,
-      "p10": 266829.12,
-      "p50": 709710.45,
-      "p90": 2124860.27,
-      "cruise": 709847.12,
+      "p10": 264040.96,
+      "p50": 710293.52,
+      "p90": 2108887.15,
+      "cruise": 710426.4,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3099,16 +3095,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 266829.12,
-      "redline": 2124860.27
+      "idle": 264040.96,
+      "redline": 2108887.15
     },
     {
-      "date": "2032-11-30",
+      "date": "2032-12-02",
       "days": 2192,
-      "p10": 272696.43,
-      "p50": 723972.97,
-      "p90": 2200756.29,
-      "cruise": 724096.46,
+      "p10": 269928.31,
+      "p50": 724563.21,
+      "p90": 2184679.79,
+      "cruise": 724683.27,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3116,16 +3112,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 272696.43,
-      "redline": 2200756.29
+      "idle": 269928.31,
+      "redline": 2184679.79
     },
     {
-      "date": "2032-12-30",
+      "date": "2033-01-01",
       "days": 2222,
-      "p10": 278471.04,
-      "p50": 737996.99,
-      "p90": 2276163.28,
-      "cruise": 738108.92,
+      "p10": 275723.61,
+      "p50": 738594.25,
+      "p90": 2259997.17,
+      "cruise": 738703.08,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3133,16 +3129,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 278471.04,
-      "redline": 2276163.28
+      "idle": 275723.61,
+      "redline": 2259997.17
     },
     {
-      "date": "2033-01-29",
+      "date": "2033-01-31",
       "days": 2252,
-      "p10": 284341.95,
-      "p50": 752241.81,
-      "p90": 2353537.02,
-      "cruise": 752343.26,
+      "p10": 281616.52,
+      "p50": 752846.17,
+      "p90": 2337292.02,
+      "cruise": 752944.81,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3150,16 +3146,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 284341.95,
-      "redline": 2353537.02
+      "idle": 281616.52,
+      "redline": 2337292.02
     },
     {
-      "date": "2033-03-01",
+      "date": "2033-03-03",
       "days": 2283,
-      "p10": 290511.16,
-      "p50": 767196.43,
-      "p90": 2435598.32,
-      "cruise": 767288.08,
+      "p10": 287809.86,
+      "p50": 767808.22,
+      "p90": 2419283.54,
+      "cruise": 767897.32,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3167,16 +3163,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 290511.16,
-      "redline": 2435598.32
+      "idle": 287809.86,
+      "redline": 2419283.54
     },
     {
-      "date": "2033-03-31",
+      "date": "2033-04-02",
       "days": 2313,
-      "p10": 296582.01,
-      "p50": 781898.97,
-      "p90": 2517094.41,
-      "cruise": 781982.03,
+      "p10": 293905.45,
+      "p50": 782518.02,
+      "p90": 2500723.96,
+      "cruise": 782598.77,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3184,16 +3180,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 296582.01,
-      "redline": 2517094.41
+      "idle": 293905.45,
+      "redline": 2500723.96
     },
     {
-      "date": "2033-05-01",
+      "date": "2033-05-03",
       "days": 2344,
-      "p10": 302960.67,
-      "p50": 797332.69,
-      "p90": 2603502.4,
-      "cruise": 797407.71,
+      "p10": 300311.16,
+      "p50": 797959.32,
+      "p90": 2587087.16,
+      "cruise": 798032.25,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3201,16 +3197,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 302960.67,
-      "redline": 2603502.4
+      "idle": 300311.16,
+      "redline": 2587087.16
     },
     {
-      "date": "2033-05-31",
+      "date": "2033-06-02",
       "days": 2374,
-      "p10": 309237.0,
-      "p50": 812504.83,
-      "p90": 2689290.32,
-      "cruise": 812572.81,
+      "p10": 306615.12,
+      "p50": 813138.85,
+      "p90": 2672844.59,
+      "cruise": 813204.94,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3218,16 +3214,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 309237.0,
-      "redline": 2689290.32
+      "idle": 306615.12,
+      "redline": 2672844.59
     },
     {
-      "date": "2033-07-01",
+      "date": "2033-07-03",
       "days": 2405,
-      "p10": 315830.9,
-      "p50": 828429.97,
-      "p90": 2780222.72,
-      "cruise": 828491.37,
+      "p10": 313239.11,
+      "p50": 829071.72,
+      "p90": 2763759.3,
+      "cruise": 829131.4,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3235,16 +3231,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 315830.9,
-      "redline": 2780222.72
+      "idle": 313239.11,
+      "redline": 2763759.3
     },
     {
-      "date": "2033-07-31",
+      "date": "2033-08-02",
       "days": 2435,
-      "p10": 322318.36,
-      "p50": 844083.71,
-      "p90": 2870477.04,
-      "cruise": 844139.33,
+      "p10": 319757.22,
+      "p50": 844732.99,
+      "p90": 2854010.39,
+      "cruise": 844787.07,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3252,16 +3248,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 322318.36,
-      "redline": 2870477.04
+      "idle": 319757.22,
+      "redline": 2854010.39
     },
     {
-      "date": "2033-08-30",
+      "date": "2033-09-01",
       "days": 2465,
-      "p10": 328911.74,
-      "p50": 859978.75,
-      "p90": 2962993.56,
-      "cruise": 860029.15,
+      "p10": 326382.77,
+      "p50": 860635.63,
+      "p90": 2946537.9,
+      "cruise": 860684.62,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3269,16 +3265,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 328911.74,
-      "redline": 2962993.56
+      "idle": 326382.77,
+      "redline": 2946537.9
     },
     {
-      "date": "2033-09-30",
+      "date": "2033-10-02",
       "days": 2496,
-      "p10": 335837.66,
-      "p50": 876660.29,
-      "p90": 3061017.4,
-      "cruise": 876705.79,
+      "p10": 333343.59,
+      "p50": 877325.08,
+      "p90": 3044588.59,
+      "cruise": 877369.31,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3286,16 +3282,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 335837.66,
-      "redline": 3061017.4
+      "idle": 333343.59,
+      "redline": 3044588.59
     },
     {
-      "date": "2033-10-30",
+      "date": "2033-11-01",
       "days": 2526,
-      "p10": 342650.73,
-      "p50": 893055.15,
-      "p90": 3158270.46,
-      "cruise": 893096.36,
+      "p10": 340192.05,
+      "p50": 893727.67,
+      "p90": 3141883.19,
+      "cruise": 893767.73,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3303,16 +3299,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 342650.73,
-      "redline": 3158270.46
+      "idle": 340192.05,
+      "redline": 3141883.19
     },
     {
-      "date": "2033-11-30",
+      "date": "2033-12-02",
       "days": 2557,
-      "p10": 349806.67,
-      "p50": 910259.56,
-      "p90": 3261285.05,
-      "cruise": 910296.77,
+      "p10": 347386.29,
+      "p50": 910940.12,
+      "p90": 3244957.41,
+      "cruise": 910976.29,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3320,16 +3316,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 349806.67,
-      "redline": 3261285.05
+      "idle": 347386.29,
+      "redline": 3244957.41
     },
     {
-      "date": "2033-12-30",
+      "date": "2034-01-01",
       "days": 2587,
-      "p10": 356845.27,
-      "p50": 927166.66,
-      "p90": 3363462.44,
-      "cruise": 927200.37,
+      "p10": 354463.66,
+      "p50": 927855.07,
+      "p90": 3347209.26,
+      "cruise": 927887.83,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3337,16 +3333,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 356845.27,
-      "redline": 3363462.44
+      "idle": 354463.66,
+      "redline": 3347209.26
     },
     {
-      "date": "2034-01-30",
+      "date": "2034-02-01",
       "days": 2618,
-      "p10": 364237.32,
-      "p50": 944906.89,
-      "p90": 3471664.67,
-      "cruise": 944937.31,
+      "p10": 361897.57,
+      "p50": 945603.45,
+      "p90": 3455506.37,
+      "cruise": 945633.02,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3354,16 +3350,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 364237.32,
-      "redline": 3471664.67
+      "idle": 361897.57,
+      "redline": 3455506.37
     },
     {
-      "date": "2034-03-01",
+      "date": "2034-03-03",
       "days": 2648,
-      "p10": 371507.4,
-      "p50": 962338.86,
-      "p90": 3578959.7,
-      "cruise": 962366.41,
+      "p10": 369209.94,
+      "p50": 963043.37,
+      "p90": 3562911.23,
+      "cruise": 963070.15,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3371,16 +3367,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 371507.4,
-      "redline": 3578959.7
+      "idle": 369209.94,
+      "redline": 3562911.23
     },
     {
-      "date": "2034-03-31",
+      "date": "2034-04-02",
       "days": 2678,
-      "p10": 378893.54,
-      "p50": 980033.64,
-      "p90": 3688844.23,
-      "cruise": 980058.59,
+      "p10": 376640.15,
+      "p50": 980746.15,
+      "p90": 3672923.91,
+      "cruise": 980770.41,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3388,16 +3384,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 378893.54,
-      "redline": 3688844.23
+      "idle": 376640.15,
+      "redline": 3672923.91
     },
     {
-      "date": "2034-05-01",
+      "date": "2034-05-03",
       "days": 2709,
-      "p10": 386649.37,
-      "p50": 998597.66,
-      "p90": 3805163.85,
-      "cruise": 998620.18,
+      "p10": 384443.43,
+      "p50": 999318.5,
+      "p90": 3789395.87,
+      "cruise": 999340.39,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3405,16 +3401,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 386649.37,
-      "redline": 3805163.85
+      "idle": 384443.43,
+      "redline": 3789395.87
     },
     {
-      "date": "2034-05-31",
+      "date": "2034-06-02",
       "days": 2739,
-      "p10": 394276.04,
-      "p50": 1016836.47,
-      "p90": 3920464.95,
-      "cruise": 1016856.86,
+      "p10": 392117.92,
+      "p50": 1017565.43,
+      "p90": 3904864.35,
+      "cruise": 1017585.25,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3422,16 +3418,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 394276.04,
-      "redline": 3920464.95
+      "idle": 392117.92,
+      "redline": 3904864.35
     },
     {
-      "date": "2034-07-01",
+      "date": "2034-07-03",
       "days": 2770,
-      "p10": 402283.61,
-      "p50": 1035969.41,
-      "p90": 4042488.18,
-      "cruise": 1035987.81,
+      "p10": 400176.9,
+      "p50": 1036706.8,
+      "p90": 4027081.87,
+      "cruise": 1036724.68,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3439,16 +3435,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 402283.61,
-      "redline": 4042488.18
+      "idle": 400176.9,
+      "redline": 4027081.87
     },
     {
-      "date": "2034-07-31",
+      "date": "2034-08-02",
       "days": 2800,
-      "p10": 410157.02,
-      "p50": 1054765.37,
-      "p90": 4163413.44,
-      "cruise": 1054782.03,
+      "p10": 408102.03,
+      "p50": 1055510.97,
+      "p90": 4148216.49,
+      "cruise": 1055527.16,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3456,16 +3452,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 410157.02,
-      "redline": 4163413.44
+      "idle": 408102.03,
+      "redline": 4148216.49
     },
     {
-      "date": "2034-08-31",
+      "date": "2034-09-02",
       "days": 2831,
-      "p10": 418422.78,
-      "p50": 1074480.86,
-      "p90": 4291357.89,
-      "cruise": 1074495.9,
+      "p10": 416423.33,
+      "p50": 1075235.0,
+      "p90": 4276400.07,
+      "cruise": 1075249.61,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3473,16 +3469,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 418422.78,
-      "redline": 4291357.89
+      "idle": 416423.33,
+      "redline": 4276400.07
     },
     {
-      "date": "2034-09-30",
+      "date": "2034-10-02",
       "days": 2861,
-      "p10": 426549.22,
-      "p50": 1093847.27,
-      "p90": 4418120.89,
-      "cruise": 1093860.88,
+      "p10": 424605.56,
+      "p50": 1094609.72,
+      "p90": 4403417.26,
+      "cruise": 1094622.94,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3490,16 +3486,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 426549.22,
-      "redline": 4418120.89
+      "idle": 424605.56,
+      "redline": 4403417.26
     },
     {
-      "date": "2034-10-31",
+      "date": "2034-11-02",
       "days": 2892,
-      "p10": 435079.75,
-      "p50": 1114159.2,
-      "p90": 4552210.36,
-      "cruise": 1114171.47,
+      "p10": 433195.91,
+      "p50": 1114930.27,
+      "p90": 4537793.72,
+      "cruise": 1114942.21,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3507,16 +3503,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 435079.75,
-      "redline": 4552210.36
+      "idle": 433195.91,
+      "redline": 4537793.72
     },
     {
-      "date": "2034-11-30",
+      "date": "2034-12-02",
       "days": 2922,
-      "p10": 443465.62,
-      "p50": 1134109.58,
-      "p90": 4685030.74,
-      "cruise": 1134120.69,
+      "p10": 441641.81,
+      "p50": 1134889.06,
+      "p90": 4670916.13,
+      "cruise": 1134899.86,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3524,16 +3520,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 443465.62,
-      "redline": 4685030.74
+      "idle": 441641.81,
+      "redline": 4670916.13
     },
     {
-      "date": "2034-12-30",
+      "date": "2035-01-01",
       "days": 2952,
-      "p10": 451981.47,
-      "p50": 1154352.2,
-      "p90": 4820912.62,
-      "cruise": 1154362.25,
+      "p10": 450219.85,
+      "p50": 1155140.12,
+      "p90": 4807124.69,
+      "cruise": 1155149.9,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3541,16 +3537,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 451981.47,
-      "redline": 4820912.62
+      "idle": 450219.85,
+      "redline": 4807124.69
     },
     {
-      "date": "2035-01-30",
+      "date": "2035-02-01",
       "days": 2983,
-      "p10": 460919.42,
-      "p50": 1175580.12,
-      "p90": 4964599.01,
-      "cruise": 1175589.2,
+      "p10": 459224.35,
+      "p50": 1176376.82,
+      "p90": 4951175.36,
+      "cruise": 1176385.64,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3558,16 +3554,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 460919.42,
-      "redline": 4964599.01
+      "idle": 459224.35,
+      "redline": 4951175.36
     },
     {
-      "date": "2035-03-01",
+      "date": "2035-03-03",
       "days": 3013,
-      "p10": 469704.48,
-      "p50": 1196427.3,
-      "p90": 5106877.52,
-      "cruise": 1196435.51,
+      "p10": 468076.08,
+      "p50": 1197232.53,
+      "p90": 5093833.06,
+      "cruise": 1197240.51,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3575,16 +3571,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 469704.48,
-      "redline": 5106877.52
+      "idle": 468076.08,
+      "redline": 5093833.06
     },
     {
-      "date": "2035-04-01",
+      "date": "2035-04-03",
       "days": 3044,
-      "p10": 478924.05,
-      "p50": 1218287.18,
-      "p90": 5257294.52,
-      "cruise": 1218294.58,
+      "p10": 477366.94,
+      "p50": 1219101.28,
+      "p90": 5244670.31,
+      "cruise": 1219108.47,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3592,16 +3588,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 478924.05,
-      "redline": 5257294.52
+      "idle": 477366.94,
+      "redline": 5244670.31
     },
     {
-      "date": "2035-05-01",
+      "date": "2035-05-03",
       "days": 3074,
-      "p10": 487985.0,
-      "p50": 1239752.98,
-      "p90": 5406205.02,
-      "cruise": 1239759.68,
+      "p10": 486499.24,
+      "p50": 1240575.7,
+      "p90": 5394015.83,
+      "cruise": 1240582.21,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3609,16 +3605,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 487985.0,
-      "redline": 5406205.02
+      "idle": 486499.24,
+      "redline": 5394015.83
     },
     {
-      "date": "2035-06-01",
+      "date": "2035-06-03",
       "days": 3105,
-      "p10": 497493.15,
-      "p50": 1262259.48,
-      "p90": 5563599.2,
-      "cruise": 1262265.52,
+      "p10": 496083.62,
+      "p50": 1263091.15,
+      "p90": 5551889.71,
+      "cruise": 1263097.02,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3626,16 +3622,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 497493.15,
-      "redline": 5563599.2
+      "idle": 496083.62,
+      "redline": 5551889.71
     },
     {
-      "date": "2035-07-01",
+      "date": "2035-07-03",
       "days": 3135,
-      "p10": 506836.79,
-      "p50": 1284358.21,
-      "p90": 5719383.57,
-      "cruise": 1284363.68,
+      "p10": 505503.47,
+      "p50": 1285198.59,
+      "p90": 5708168.36,
+      "cruise": 1285203.9,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3643,16 +3639,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 506836.79,
-      "redline": 5719383.57
+      "idle": 505503.47,
+      "redline": 5708168.36
     },
     {
-      "date": "2035-08-01",
+      "date": "2035-08-03",
       "days": 3166,
-      "p10": 516640.62,
-      "p50": 1307526.22,
-      "p90": 5884008.3,
-      "cruise": 1307531.15,
+      "p10": 515388.63,
+      "p50": 1308375.62,
+      "p90": 5873335.86,
+      "cruise": 1308380.42,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3660,16 +3656,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 516640.62,
-      "redline": 5884008.3
+      "idle": 515388.63,
+      "redline": 5873335.86
     },
     {
-      "date": "2035-08-31",
+      "date": "2035-09-02",
       "days": 3196,
-      "p10": 526273.86,
-      "p50": 1330272.42,
-      "p90": 6046915.07,
-      "cruise": 1330276.88,
+      "p10": 525103.14,
+      "p50": 1331130.61,
+      "p90": 6036799.78,
+      "cruise": 1331134.94,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3677,16 +3673,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 526273.86,
-      "redline": 6046915.07
+      "idle": 525103.14,
+      "redline": 6036799.78
     },
     {
-      "date": "2035-09-30",
+      "date": "2035-10-02",
       "days": 3226,
-      "p10": 536052.11,
-      "p50": 1353342.45,
-      "p90": 6213417.91,
-      "cruise": 1353346.49,
+      "p10": 534965.2,
+      "p50": 1354209.46,
+      "p90": 6203892.02,
+      "cruise": 1354213.38,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3694,16 +3690,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 536052.11,
-      "redline": 6213417.91
+      "idle": 534965.2,
+      "redline": 6203892.02
     },
     {
-      "date": "2035-10-31",
+      "date": "2035-11-02",
       "days": 3257,
-      "p10": 546310.47,
-      "p50": 1377525.51,
-      "p90": 6389315.18,
-      "cruise": 1377529.15,
+      "p10": 545312.89,
+      "p50": 1378401.67,
+      "p90": 6380433.23,
+      "cruise": 1378405.2,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3711,16 +3707,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 546310.47,
-      "redline": 6389315.18
+      "idle": 545312.89,
+      "redline": 6380433.23
     },
     {
-      "date": "2035-11-30",
+      "date": "2035-12-02",
       "days": 3287,
-      "p10": 556388.87,
-      "p50": 1401265.12,
-      "p90": 6563323.86,
-      "cruise": 1401268.41,
+      "p10": 555480.44,
+      "p50": 1402150.17,
+      "p90": 6555099.78,
+      "cruise": 1402153.37,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3728,16 +3724,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 556388.87,
-      "redline": 6563323.86
+      "idle": 555480.44,
+      "redline": 6555099.78
     },
     {
-      "date": "2035-12-31",
+      "date": "2036-01-02",
       "days": 3318,
-      "p10": 566961.09,
-      "p50": 1426147.86,
-      "p90": 6747113.55,
-      "cruise": 1426150.82,
+      "p10": 566147.61,
+      "p50": 1427042.14,
+      "p90": 6739606.17,
+      "cruise": 1427045.02,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3745,16 +3741,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 566961.09,
-      "redline": 6747113.55
+      "idle": 566147.61,
+      "redline": 6739606.17
     },
     {
-      "date": "2036-01-30",
+      "date": "2036-02-01",
       "days": 3348,
-      "p10": 577346.85,
-      "p50": 1450572.17,
-      "p90": 6928893.79,
-      "cruise": 1450574.85,
+      "p10": 576628.06,
+      "p50": 1451475.42,
+      "p90": 6922116.69,
+      "cruise": 1451478.02,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3762,16 +3758,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 577346.85,
-      "redline": 6928893.79
+      "idle": 576628.06,
+      "redline": 6922116.69
     },
     {
-      "date": "2036-03-01",
+      "date": "2036-03-03",
       "days": 3379,
-      "p10": 588240.46,
-      "p50": 1476170.34,
-      "p90": 7120854.13,
-      "cruise": 1476172.76,
+      "p10": 587622.45,
+      "p50": 1477082.88,
+      "p90": 7114870.65,
+      "cruise": 1477085.23,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3779,16 +3775,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 588240.46,
-      "redline": 7120854.13
+      "idle": 587622.45,
+      "redline": 7114870.65
     },
     {
-      "date": "2036-03-31",
+      "date": "2036-04-02",
       "days": 3409,
-      "p10": 598940.93,
-      "p50": 1501294.72,
-      "p90": 7310678.76,
-      "cruise": 1501296.9,
+      "p10": 598423.34,
+      "p50": 1502216.29,
+      "p90": 7305502.07,
+      "cruise": 1502218.42,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3796,16 +3792,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 598940.93,
-      "redline": 7310678.76
+      "idle": 598423.34,
+      "redline": 7305502.07
     },
     {
-      "date": "2036-04-30",
+      "date": "2036-05-02",
       "days": 3439,
-      "p10": 609798.91,
-      "p50": 1526769.1,
-      "p90": 7504561.94,
-      "cruise": 1526771.08,
+      "p10": 609384.64,
+      "p50": 1527699.74,
+      "p90": 7500231.22,
+      "cruise": 1527701.66,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3813,16 +3809,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 609798.91,
-      "redline": 7504561.94
+      "idle": 609384.64,
+      "redline": 7500231.22
     },
     {
-      "date": "2036-05-31",
+      "date": "2036-06-02",
       "days": 3470,
-      "p10": 621186.21,
-      "p50": 1553464.37,
-      "p90": 7709244.53,
-      "cruise": 1553466.15,
+      "p10": 620881.81,
+      "p50": 1554404.41,
+      "p90": 7705830.24,
+      "cruise": 1554406.14,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3830,16 +3826,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 621186.21,
-      "redline": 7709244.53
+      "idle": 620881.81,
+      "redline": 7705830.24
     },
     {
-      "date": "2036-06-30",
+      "date": "2036-07-02",
       "days": 3500,
-      "p10": 632370.07,
-      "p50": 1579662.19,
-      "p90": 7911592.66,
-      "cruise": 1579663.8,
+      "p10": 632175.05,
+      "p50": 1580611.36,
+      "p90": 7909107.24,
+      "cruise": 1580612.93,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3847,16 +3843,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 632370.07,
-      "redline": 7911592.66
+      "idle": 632175.05,
+      "redline": 7909107.24
     },
     {
-      "date": "2036-07-31",
+      "date": "2036-08-02",
       "days": 3531,
-      "p10": 644098.06,
-      "p50": 1607113.24,
-      "p90": 8125171.84,
-      "cruise": 1607114.69,
+      "p10": 644019.28,
+      "p50": 1608071.87,
+      "p90": 8123690.82,
+      "cruise": 1608073.28,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3864,16 +3860,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 644098.06,
-      "redline": 8125171.84
+      "idle": 644019.28,
+      "redline": 8123690.82
     },
     {
-      "date": "2036-08-30",
+      "date": "2036-09-01",
       "days": 3561,
-      "p10": 655615.46,
-      "p50": 1634050.48,
-      "p90": 8336276.1,
-      "cruise": 1634051.79,
+      "p10": 655652.32,
+      "p50": 1635018.29,
+      "p90": 8335811.35,
+      "cruise": 1635019.57,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3881,16 +3877,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 655615.46,
-      "redline": 8336276.1
+      "idle": 655652.32,
+      "redline": 8335811.35
     },
     {
-      "date": "2036-09-30",
+      "date": "2036-10-02",
       "days": 3592,
-      "p10": 667692.11,
-      "p50": 1662273.94,
-      "p90": 8559056.67,
-      "cruise": 1662275.12,
+      "p10": 667851.8,
+      "p50": 1663251.28,
+      "p90": 8559689.02,
+      "cruise": 1663252.43,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3898,16 +3894,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 667692.11,
-      "redline": 8559056.67
+      "idle": 667851.8,
+      "redline": 8559689.02
     },
     {
-      "date": "2036-10-30",
+      "date": "2036-11-01",
       "days": 3622,
-      "p10": 679550.82,
-      "p50": 1689966.82,
-      "p90": 8779215.86,
-      "cruise": 1689967.89,
+      "p10": 679832.65,
+      "p50": 1690953.4,
+      "p90": 8780956.53,
+      "cruise": 1690954.44,
       "band_source": "taper_conformal_to_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3915,16 +3911,16 @@
         "high": "Redline",
         "kind": "taper"
       },
-      "idle": 679550.82,
-      "redline": 8779215.86
+      "idle": 679832.65,
+      "redline": 8780956.53
     },
     {
-      "date": "2036-11-29",
+      "date": "2036-12-01",
       "days": 3652,
-      "p10": 691580.67,
-      "p50": 1718038.33,
-      "p90": 9003945.31,
-      "cruise": 1718038.33,
+      "p10": 691987.91,
+      "p50": 1719034.16,
+      "p90": 9006841.2,
+      "cruise": 1719034.16,
       "band_source": "idle_redline_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3932,16 +3928,16 @@
         "high": "Redline",
         "kind": "corridor"
       },
-      "idle": 691580.67,
-      "redline": 9003945.31
+      "idle": 691987.91,
+      "redline": 9006841.2
     },
     {
-      "date": "2041-11-30",
+      "date": "2041-12-02",
       "days": 5479,
-      "p10": 1737887.12,
-      "p50": 4317293.41,
-      "p90": 22626197.07,
-      "cruise": 4317293.41,
+      "p10": 1738532.97,
+      "p50": 4318858.07,
+      "p90": 22628560.72,
+      "cruise": 4318858.07,
       "band_source": "idle_redline_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3949,16 +3945,16 @@
         "high": "Redline",
         "kind": "corridor"
       },
-      "idle": 1737887.12,
-      "redline": 22626197.07
+      "idle": 1738532.97,
+      "redline": 22628560.72
     },
     {
-      "date": "2046-11-30",
+      "date": "2046-12-02",
       "days": 7305,
-      "p10": 3830773.26,
-      "p50": 9516482.38,
-      "p90": 49874258.02,
-      "cruise": 9516482.38,
+      "p10": 3831561.18,
+      "p50": 9518352.07,
+      "p90": 49871193.83,
+      "cruise": 9518352.07,
       "band_source": "idle_redline_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3966,16 +3962,16 @@
         "high": "Redline",
         "kind": "corridor"
       },
-      "idle": 3830773.26,
-      "redline": 49874258.02
+      "idle": 3831561.18,
+      "redline": 49871193.83
     },
     {
-      "date": "2051-11-30",
+      "date": "2051-12-02",
       "days": 9131,
-      "p10": 7655312.02,
-      "p50": 19017476.87,
-      "p90": 99667346.7,
-      "cruise": 19017476.87,
+      "p10": 7655876.26,
+      "p50": 19018703.4,
+      "p90": 99648073.21,
+      "cruise": 19018703.4,
       "band_source": "idle_redline_corridor",
       "band_labels": {
         "low": "Idle",
@@ -3983,16 +3979,16 @@
         "high": "Redline",
         "kind": "corridor"
       },
-      "idle": 7655312.02,
-      "redline": 99667346.7
+      "idle": 7655876.26,
+      "redline": 99648073.21
     },
     {
-      "date": "2056-11-30",
+      "date": "2056-12-02",
       "days": 10958,
-      "p10": 14177527.51,
-      "p50": 35220093.03,
-      "p90": 184582489.37,
-      "cruise": 35220093.03,
+      "p10": 14177038.45,
+      "p50": 35218553.72,
+      "p90": 184526828.43,
+      "cruise": 35218553.72,
       "band_source": "idle_redline_corridor",
       "band_labels": {
         "low": "Idle",
@@ -4000,19 +3996,19 @@
         "high": "Redline",
         "kind": "corridor"
       },
-      "idle": 14177527.51,
-      "redline": 184582489.37
+      "idle": 14177038.45,
+      "redline": 184526828.43
     }
   ],
   "reading": {
-    "as_of": "2026-11-30",
-    "models_generated_at": "2026-11-30T19:38:53Z",
-    "backtest_generated_at": "2026-11-30T19:38:53Z",
-    "spot": 58136.0,
-    "cruise": 143963.29,
-    "deviation_pct": -59.62,
-    "z_score": -1.309,
-    "residual_percentile": 2.66,
+    "as_of": "2026-12-02",
+    "models_generated_at": "2026-12-02T03:22:18Z",
+    "backtest_generated_at": "2026-12-02T03:22:19Z",
+    "spot": 59703.0,
+    "cruise": 144154.55,
+    "deviation_pct": -58.58,
+    "z_score": -1.272,
+    "residual_percentile": 3.41,
     "noise_abs": 0.3,
     "bucket": {
       "z_low": -99.0,
@@ -4025,69 +4021,69 @@
     },
     "signals": {
       "power_law_z_realtime": {
-        "spearman_vs_fwd_1y": -0.514,
-        "n_months": 155,
+        "spearman_vs_fwd_1y": -0.513,
+        "n_months": 156,
         "first_origin": "2013-01-01",
-        "approx_independent_windows": 12.8
+        "approx_independent_windows": 12.9
       },
       "mayer_multiple": {
-        "spearman_vs_fwd_1y": 0.17,
-        "n_months": 155,
+        "spearman_vs_fwd_1y": 0.176,
+        "n_months": 156,
         "first_origin": "2013-01-01",
-        "approx_independent_windows": 12.8
+        "approx_independent_windows": 12.9
       },
       "wma200_distance": {
-        "spearman_vs_fwd_1y": -0.496,
-        "n_months": 137,
+        "spearman_vs_fwd_1y": -0.492,
+        "n_months": 138,
         "first_origin": "2014-07-01",
-        "approx_independent_windows": 11.3
+        "approx_independent_windows": 11.4
       },
       "price_vs_hashrate_fit": {
-        "spearman_vs_fwd_1y": -0.311,
-        "n_months": 155,
+        "spearman_vs_fwd_1y": -0.315,
+        "n_months": 156,
         "first_origin": "2013-01-01",
-        "approx_independent_windows": 12.8
+        "approx_independent_windows": 12.9
       },
       "fear_greed": {
-        "spearman_vs_fwd_1y": 0.077,
-        "n_months": 93,
+        "spearman_vs_fwd_1y": 0.088,
+        "n_months": 94,
         "first_origin": "2018-03-01",
-        "approx_independent_windows": 7.7
+        "approx_independent_windows": 7.8
       }
     },
     "horizon_bias": [
       {
         "horizon_days": 365,
-        "trend_bias_pct": -16.1,
-        "trend_mae_factor": 1.994,
-        "random_walk_mae_factor": 2.384,
-        "coverage_outer": 0.8452,
-        "share_below_outer": 0.1419,
-        "share_above_outer": 0.0129,
+        "trend_bias_pct": -16.6,
+        "trend_mae_factor": 1.997,
+        "random_walk_mae_factor": 2.377,
+        "coverage_outer": 0.8397,
+        "share_below_outer": 0.1474,
+        "share_above_outer": 0.0128,
         "approx_independent_windows": 12.9,
-        "n_origins": 155
+        "n_origins": 156
       },
       {
         "horizon_days": 730,
-        "trend_bias_pct": -26.2,
-        "trend_mae_factor": 1.825,
-        "random_walk_mae_factor": 3.143,
-        "coverage_outer": 0.8671,
-        "share_below_outer": 0.1329,
+        "trend_bias_pct": -26.5,
+        "trend_mae_factor": 1.83,
+        "random_walk_mae_factor": 3.129,
+        "coverage_outer": 0.8611,
+        "share_below_outer": 0.1389,
         "share_above_outer": 0.0,
         "approx_independent_windows": 6.0,
-        "n_origins": 143
+        "n_origins": 144
       },
       {
         "horizon_days": 1461,
-        "trend_bias_pct": -23.6,
-        "trend_mae_factor": 1.784,
-        "random_walk_mae_factor": 8.5,
-        "coverage_outer": 0.9076,
-        "share_below_outer": 0.0924,
+        "trend_bias_pct": -24.2,
+        "trend_mae_factor": 1.792,
+        "random_walk_mae_factor": 8.44,
+        "coverage_outer": 0.9,
+        "share_below_outer": 0.1,
         "share_above_outer": 0.0,
         "approx_independent_windows": 2.5,
-        "n_origins": 119
+        "n_origins": 120
       }
     ],
     "short_term_90": {
@@ -4099,20 +4095,20 @@
     "walkforward_floor": {
       "horizon_days": 365,
       "quantile": 0.025,
-      "n_origins": 155,
-      "offset_log10": -0.732485,
-      "floor_price": 36105.6,
-      "cruise_price": 195011.23,
-      "in_sample_outer_offset_log10": -0.39519,
+      "n_origins": 156,
+      "offset_log10": -0.732137,
+      "floor_price": 36178.63,
+      "cruise_price": 195249.38,
+      "in_sample_outer_offset_log10": -0.395186,
       "note": "2.5th percentile of past 1-year log misses versus the Cruise line, priced off today's Cruise one year out. Fitted on the same walk-forward errors it summarizes. Does not replace Idle or P10."
     },
     "peak_stress": {
       "kind": "median_step_from_closed_era_sigma",
       "closed_era_sigma": [
-        4.0343,
-        3.4507,
-        2.6889,
-        1.8668
+        4.0338,
+        3.4505,
+        2.689,
+        1.8671
       ],
       "closed_era_dates": [
         "2011-06-11",
@@ -4120,12 +4116,12 @@
         "2017-12-17",
         "2021-03-14"
       ],
-      "median_step": -0.7618,
-      "stress_sigma": 1.105,
+      "median_step": -0.7615,
+      "stress_sigma": 1.1056,
       "steps_strictly_down": true,
       "eval_date": "2028-04-15",
-      "cruise_price": 217641.48,
-      "stress_price": 468007.42,
+      "cruise_price": 217553.6,
+      "stress_price": 468032.03,
       "note": "Median step between successive closed-era peak sigmas, applied once to the last closed era and scored on today's fit. A scenario label, not a percentile. A decaying probability band was tested and rejected."
     }
   },
@@ -4134,7 +4130,7 @@
       "id": "power_law_ar1",
       "name": "Power law + AR(1) residual",
       "role": "P50 path (mean-reverting toward Cruise)",
-      "trust_note": "\u03c6=0.889 per 30d; walk-forward 1y typical miss \u00d71.994"
+      "trust_note": "\u03c6=0.889 per 30d; walk-forward 1y typical miss \u00d71.997"
     },
     {
       "id": "conformal_bands",
@@ -4157,8 +4153,8 @@
     {
       "id": "closed_loop",
       "name": "Ledger closed-loop nudge",
-      "role": "Inactive \u2014 no live recalibration",
-      "trust_note": "2 matured ledger calls. Forecasts are not adjusted from live outcomes."
+      "role": "Shrunk nudge from matured ledger misses",
+      "trust_note": "Capped nudge from 3 matured calls. Not a confidence interval."
     }
   ],
   "learning": {
@@ -4192,6 +4188,21 @@
         },
         "floor": 57668.27,
         "ceiling": 755579.17
+      },
+      {
+        "issued": "2026-11-01",
+        "horizon_days": 30,
+        "target_date": "2026-12-01",
+        "trend": 145471.78,
+        "outcome": {
+          "actual_date": "2026-12-02",
+          "actual": 59703.0,
+          "miss_factor": 0.4104,
+          "inside_inner": false,
+          "inside_outer": true
+        },
+        "floor": 58689.41,
+        "ceiling": 767433.5
       }
     ],
     "miss_by_year": [
@@ -4269,73 +4280,73 @@
       },
       {
         "year": 2025,
-        "n": 11,
-        "mae_factor": 1.827,
-        "bias_pct": -45.3
+        "n": 12,
+        "mae_factor": 1.885,
+        "bias_pct": -46.9
       }
     ],
     "backtest_horizons": [
       {
         "horizon_days": 365,
-        "n_origins": 155,
+        "n_origins": 156,
         "approx_independent_windows": 12.9,
-        "trend_mae_factor": 1.994,
-        "trend_bias_pct": -16.1,
-        "random_walk_mae_factor": 2.384,
-        "coverage_outer": 0.8452,
-        "coverage_inner": 0.6645,
-        "coverage_gaussian_2sigma": 0.9548,
-        "share_below_outer": 0.1419,
-        "share_above_outer": 0.0129
+        "trend_mae_factor": 1.997,
+        "trend_bias_pct": -16.6,
+        "random_walk_mae_factor": 2.377,
+        "coverage_outer": 0.8397,
+        "coverage_inner": 0.6603,
+        "coverage_gaussian_2sigma": 0.9551,
+        "share_below_outer": 0.1474,
+        "share_above_outer": 0.0128
       },
       {
         "horizon_days": 730,
-        "n_origins": 143,
+        "n_origins": 144,
         "approx_independent_windows": 6.0,
-        "trend_mae_factor": 1.825,
-        "trend_bias_pct": -26.2,
-        "random_walk_mae_factor": 3.143,
-        "coverage_outer": 0.8671,
-        "coverage_inner": 0.7902,
-        "coverage_gaussian_2sigma": 0.9441,
-        "share_below_outer": 0.1329,
+        "trend_mae_factor": 1.83,
+        "trend_bias_pct": -26.5,
+        "random_walk_mae_factor": 3.129,
+        "coverage_outer": 0.8611,
+        "coverage_inner": 0.7847,
+        "coverage_gaussian_2sigma": 0.9444,
+        "share_below_outer": 0.1389,
         "share_above_outer": 0.0
       },
       {
         "horizon_days": 1461,
-        "n_origins": 119,
+        "n_origins": 120,
         "approx_independent_windows": 2.5,
-        "trend_mae_factor": 1.784,
-        "trend_bias_pct": -23.6,
-        "random_walk_mae_factor": 8.5,
-        "coverage_outer": 0.9076,
-        "coverage_inner": 0.7647,
-        "coverage_gaussian_2sigma": 0.9748,
-        "share_below_outer": 0.0924,
+        "trend_mae_factor": 1.792,
+        "trend_bias_pct": -24.2,
+        "random_walk_mae_factor": 8.44,
+        "coverage_outer": 0.9,
+        "coverage_inner": 0.7583,
+        "coverage_gaussian_2sigma": 0.975,
+        "share_below_outer": 0.1,
         "share_above_outer": 0.0
       }
     ],
     "ledger_started": "2026-09-30",
-    "ledger_updated_at": "2026-11-30",
-    "ledger_note": "Live ledger scores 30d/90d/1y/2y/4y; other cards are scenario-labeled. Closed-loop inactive (2 matured) \u2014 no live recalibration.",
+    "ledger_updated_at": "2026-12-02",
+    "ledger_note": "Live ledger scores 30d/90d/1y/2y/4y; other cards are scenario-labeled. Closed-loop active (matured n=3): a shrunk, capped nudge from published\u2192outcome misses may shift \u22644y paths. Not a confidence interval.",
     "correction": {
-      "status": "inactive_below_min_n",
-      "n_matured_total": 2,
+      "status": "active",
+      "n_matured_total": 3,
       "pooled": {
-        "n": 2,
+        "n": 3,
         "bias_log10": 0.0,
         "widen_log10": 0.0
       },
       "horizons": {
         "30": {
           "horizon_days": 30,
-          "n": 2,
-          "bias_log10": 0.0,
+          "n": 3,
+          "bias_log10": -0.061237,
           "widen_log10": 0.0,
-          "raw_mean_log_err": -0.265888,
+          "raw_mean_log_err": -0.306186,
           "outer_miss_rate": 0.0,
-          "source": "identity",
-          "active": false
+          "source": "ledger_horizon",
+          "active": true
         },
         "90": {
           "horizon_days": 90,

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T19:38:54Z",
+  "generated_at": "2026-12-02T03:22:19Z",
   "note_path": "pipeline/notes/FORECAST_CLOSED_LOOP_V1.md",
   "ledger_started": "2026-09-30",
-  "ledger_updated_at": "2026-11-30",
-  "ledger_entries": 3,
-  "status": "inactive_below_min_n",
+  "ledger_updated_at": "2026-12-02",
+  "ledger_entries": 4,
+  "status": "active",
   "kappa": 12.0,
   "min_n_horizon": 3,
   "min_n_pooled": 4,
@@ -13,20 +13,20 @@
   "max_widen": 0.08,
   "outer_miss_target": 0.2,
   "pooled": {
-    "n": 2,
+    "n": 3,
     "bias_log10": 0.0,
     "widen_log10": 0.0
   },
   "horizons": {
     "30": {
       "horizon_days": 30,
-      "n": 2,
-      "bias_log10": 0.0,
+      "n": 3,
+      "bias_log10": -0.061237,
       "widen_log10": 0.0,
-      "raw_mean_log_err": -0.265888,
+      "raw_mean_log_err": -0.306186,
       "outer_miss_rate": 0.0,
-      "source": "identity",
-      "active": false
+      "source": "ledger_horizon",
+      "active": true
     },
     "90": {
       "horizon_days": 90,
@@ -79,7 +79,7 @@
       "active": false
     }
   },
-  "n_matured_total": 2,
+  "n_matured_total": 3,
   "matured": [
     {
       "issued": "2026-09-30",
@@ -93,6 +93,13 @@
       "horizon_days": 30,
       "target_date": "2026-10-31",
       "log_err": -0.265447,
+      "inside_outer": true
+    },
+    {
+      "issued": "2026-11-01",
+      "horizon_days": 30,
+      "target_date": "2026-12-01",
+      "log_err": -0.386783,
       "inside_outer": true
     }
   ],

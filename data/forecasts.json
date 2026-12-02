@@ -143,7 +143,13 @@
           "inner_high": 304765.47,
           "floor": 58689.41,
           "ceiling": 767433.5,
-          "outcome": null
+          "outcome": {
+            "actual_date": "2026-12-02",
+            "actual": 59703.0,
+            "miss_factor": 0.4104,
+            "inside_inner": false,
+            "inside_outer": true
+          }
         },
         {
           "horizon_days": 90,
@@ -186,8 +192,66 @@
           "outcome": null
         }
       ]
+    },
+    {
+      "issued": "2026-12-02",
+      "price_at_issue": 59703.0,
+      "a": -16.16369,
+      "b": 5.588086,
+      "horizons": [
+        {
+          "horizon_days": 30,
+          "target_date": "2027-01-01",
+          "trend": 147887.77,
+          "inner_low": 76041.08,
+          "inner_high": 310391.81,
+          "floor": 59531.42,
+          "ceiling": 774854.68,
+          "outcome": null
+        },
+        {
+          "horizon_days": 90,
+          "target_date": "2027-03-02",
+          "trend": 155592.34,
+          "inner_low": 80002.62,
+          "inner_high": 326562.43,
+          "floor": 62632.86,
+          "ceiling": 815222.63,
+          "outcome": null
+        },
+        {
+          "horizon_days": 365,
+          "target_date": "2027-12-02",
+          "trend": 195249.38,
+          "inner_low": 100393.51,
+          "inner_high": 409795.95,
+          "floor": 78596.58,
+          "ceiling": 1023004.77,
+          "outcome": null
+        },
+        {
+          "horizon_days": 730,
+          "target_date": "2028-12-01",
+          "trend": 260353.8,
+          "inner_low": 133868.97,
+          "inner_high": 546439.3,
+          "floor": 104804.02,
+          "ceiling": 1364117.97,
+          "outcome": null
+        },
+        {
+          "horizon_days": 1461,
+          "target_date": "2030-12-02",
+          "trend": 444654.22,
+          "inner_low": 228632.74,
+          "inner_high": 933255.2,
+          "floor": 178993.15,
+          "ceiling": 2329755.9,
+          "outcome": null
+        }
+      ]
     }
   ],
   "started": "2026-09-30",
-  "updated_at": "2026-11-30"
+  "updated_at": "2026-12-02"
 }

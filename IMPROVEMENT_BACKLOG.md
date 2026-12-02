@@ -267,3 +267,23 @@ Considered and deferred (not implemented, flagged rather than silently dropped):
 
 ### [2026-10-15] Folded public Forecast from btc-watcher into BER
 Description: Sticky section nav + data/scenario_forecast.json (anchored P10/P50/P90 from BER power-law residuals). No holdings/PII. Private btc-watcher remains to archive after owner confirms.
+
+### [audit] continuity (price_daily) -- WARN (2026-12-02)
+Source: audit-auto
+Description: 1 gap(s) in daily series, first at 2026-11-30 -> 2026-12-02
+Suggested fix: (fill in during the next /improve pass)
+
+### [audit] continuity (hashrate_daily) -- WARN (2026-12-02)
+Source: audit-auto
+Description: 1 gap(s) in daily series, first at 2026-11-30 -> 2026-12-02
+Suggested fix: (fill in during the next /improve pass)
+
+### [audit] continuity (supply_daily) -- WARN (2026-12-02)
+Source: audit-auto
+Description: 1 gap(s) in daily series, first at 2026-11-30 -> 2026-12-02
+Suggested fix: (fill in during the next /improve pass)
+
+### [audit] continuity (fng_daily) -- WARN (2026-12-02)
+Source: audit-auto
+Description: 1 gap(s) in daily series, first at 2026-11-30 -> 2026-12-02
+Suggested fix: (fill in during the next /improve pass)
