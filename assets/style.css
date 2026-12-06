@@ -1439,10 +1439,53 @@ table[aria-label="Published projections"] td:last-child {
 }
 /* Keep hash / nav jumps clear of the sticky bar (+ Island inset) */
 #live,
+#clock,
 #models,
 #forecast,
 #health {
   scroll-margin-top: calc(env(safe-area-inset-top, 0px) + 88px);
+}
+
+.cycle-figures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem 1rem;
+  margin: 0.85rem 0 0.4rem;
+}
+.cycle-figures .value {
+  font-family: var(--font-data);
+  font-size: 1.35rem;
+  color: var(--ink);
+}
+.cycle-figures .label {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  color: var(--ink-dim);
+  margin-top: 0.15rem;
+}
+.desk-label {
+  display: block;
+  margin: 0.7rem 0 0.25rem;
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  color: var(--ink-dim);
+}
+.desk-input {
+  width: 100%;
+  max-width: 28rem;
+  box-sizing: border-box;
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--panel-border);
+  border-radius: 3px;
+  padding: 0.45rem 0.55rem;
+  font-family: var(--font-data);
+  font-size: 0.9rem;
+}
+#desk-clear { margin-top: 0.75rem; }
+@media (max-width: 720px) {
+  .cycle-figures { grid-template-columns: 1fr; }
+  .site-nav-links a { padding: 8px 8px; }
 }
 
 /* Light scanline veil — tasteful; off under reduced motion */

@@ -26,6 +26,7 @@
 
   const charts = {};
   let modelsDoc = null;
+  let clockDoc = null;
   let backtestDoc = null;
   let ledgerDoc = null;
   let priceHistorySeries = [];
@@ -1599,6 +1600,100 @@
   }
 
   // ======================================================================
+  // Cycle clock -- drawdown since each era high (not the halving multiple)
+  // ======================================================================
+
+  function renderCycleClock(colors) {
+    const chart = getOrInitChart("cycle-clock-chart");
+    if (!chart || !clockDoc) {
+      setChartStatus("cycle-clock-chart", clockDoc ? "error" : "error", "cycle clock failed to load");
+      return;
+    }
+    const bears = clockDoc.bears || [];
+    const windowMin = clockDoc.peak_to_low && clockDoc.peak_to_low.min_days;
+    const windowMax = clockDoc.peak_to_low && clockDoc.peak_to_low.max_days;
+    const series = bears.map((bear, index) => {
+      const current = bear.is_current;
+      const color = current ? colors.accent : colors.inkDim;
+      const opacity = current ? 1 : 0.35 + (0.4 * index) / Math.max(bears.length - 2, 1);
+      return {
+        name: bear.label,
+        type: "line",
+        showSymbol: false,
+        data: bear.points,
+        lineStyle: { width: current ? 2.5 : 1.25, color, opacity },
+        itemStyle: { color },
+        z: current ? 5 : 1,
+        endLabel: {
+          show: true,
+          formatter: () => bear.label,
+          color,
+          fontFamily: colors.fontData,
+          fontSize: 11,
+        },
+      };
+    });
+    if (windowMin != null && windowMax != null) {
+      series.push({
+        name: "Prior low window",
+        type: "line",
+        data: [],
+        markArea: {
+          silent: true,
+          itemStyle: { color: "rgba(120, 160, 120, 0.12)" },
+          data: [[{ xAxis: windowMin }, { xAxis: windowMax }]],
+        },
+      });
+    }
+    chart.setOption(
+      {
+        backgroundColor: "transparent",
+        animation: !prefersReducedMotion(),
+        textStyle: { fontFamily: colors.fontData, color: colors.inkDim },
+        grid: { left: 8, right: 48, top: 28, bottom: 32, containLabel: true },
+        legend: {
+          top: 0,
+          data: bears.map((bear) => bear.label),
+          itemWidth: 14,
+          itemHeight: 8,
+          textStyle: { color: colors.inkDim, fontSize: 11 },
+        },
+        xAxis: {
+          type: "value",
+          name: "days since the high",
+          nameLocation: "middle",
+          nameGap: 22,
+          min: 0,
+          axisLabel: { color: colors.inkDim },
+          splitLine: { show: false },
+        },
+        yAxis: {
+          type: "value",
+          axisLabel: { color: colors.inkDim, formatter: (v) => v + "%" },
+          splitLine: { show: false },
+        },
+        series,
+        tooltip: baseTooltip(colors, {
+          trigger: "axis",
+          formatter: (params) => {
+            const rows = (params || []).filter((p) => p.data);
+            if (!rows.length) return "";
+            const day = rows[0].data[0];
+            return (
+              "day " +
+              day +
+              "<br/>" +
+              rows.map((p) => p.marker + " " + p.seriesName + ": " + p.data[1] + "%").join("<br/>")
+            );
+          },
+        }),
+      },
+      true
+    );
+    setChartStatus("cycle-clock-chart", "ready");
+  }
+
+  // ======================================================================
   // lifecycle
   // ======================================================================
 
@@ -1616,6 +1711,7 @@
     const colors = colorTokens();
     safely("power-law-chart", () => renderPowerLaw(colors));
     safely("cycle-overlay-chart", () => renderCycleOverlay(colors));
+    safely("cycle-clock-chart", () => renderCycleClock(colors));
     safely("mayer-200wma-chart", () => renderMayerAnd200wma(colors));
     safely("market-sentiment-chart", () => renderMarketSentiment(colors));
     safely("track-record-chart", () => renderTrackRecord(colors));
@@ -1657,7 +1753,7 @@
     });
   }
 
-  const CHART_IDS = ["power-law-chart", "cycle-overlay-chart", "mayer-200wma-chart", "market-sentiment-chart", "track-record-chart"];
+  const CHART_IDS = ["power-law-chart", "cycle-overlay-chart", "cycle-clock-chart", "mayer-200wma-chart", "market-sentiment-chart", "track-record-chart"];
 
   let loadStarted = false;
   async function loadAndRender() {
@@ -1667,13 +1763,14 @@
     initPowerLawControls();
     initSentimentControls();
 
-    const [echartsResult, modelsResult, priceResult, fngResult, backtestResult, ledgerResult] = await Promise.allSettled([
+    const [echartsResult, modelsResult, priceResult, fngResult, backtestResult, ledgerResult, clockResult] = await Promise.allSettled([
       loadEchartsScript(),
       fetchJSON("data/models.json"),
       fetchJSON("data/history/price_daily.json"),
       fetchJSON("data/history/fng_daily.json"),
       fetchJSON("data/backtest.json"),
       fetchJSON("data/forecasts.json"),
+      fetchJSON("data/cycle_clock.json"),
     ]);
 
     if (echartsResult.status === "rejected") {
@@ -1696,6 +1793,8 @@
     else console.warn("fng_daily.json unavailable", fngResult.reason);
     if (backtestResult.status === "fulfilled") backtestDoc = backtestResult.value;
     if (ledgerResult.status === "fulfilled") ledgerDoc = ledgerResult.value;
+    if (clockResult.status === "fulfilled") clockDoc = clockResult.value;
+    else console.warn("cycle_clock.json unavailable", clockResult.reason);
 
     renderAll();
     const pl = charts["power-law-chart"];
@@ -1712,7 +1811,7 @@
 
   // Models card is the usual trigger. The Forecast fan is too: opening
   // #forecast directly must still load ECharts or the cone never draws.
-  const lazyTriggers = ["power-law-card", "forecast-fan-chart"]
+  const lazyTriggers = ["power-law-card", "forecast-fan-chart", "cycle-clock-chart"]
     .map((id) => document.getElementById(id))
     .filter(Boolean);
   if (lazyTriggers.length && "IntersectionObserver" in window) {

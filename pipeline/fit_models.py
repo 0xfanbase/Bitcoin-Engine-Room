@@ -686,8 +686,12 @@ def run_fit(*, dry_run: bool = False) -> dict:
     # break the Price Models section.
     jsonschema.validate(document, load_json(SCHEMA_PATH))
 
+    from pipeline.cycle_clock import build_cycle_clock, write_cycle_clock
+
+    clock = build_cycle_clock(price_series, constants)
     if not dry_run:
         write_json(MODELS_OUT_PATH, document)
+        write_cycle_clock(clock)
 
     return document
 

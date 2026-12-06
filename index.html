@@ -26,7 +26,7 @@
 </head>
 <body>
 
-<a class="skip-link" href="#power-law-card">Skip to price models</a>
+<a class="skip-link" href="#clock">Skip to the cycle clock</a>
 
 <canvas id="digital-rain-canvas" aria-hidden="true"></canvas>
 
@@ -36,6 +36,7 @@
     <a class="site-nav-brand" href="#live">BTC Engine Room</a>
     <div class="site-nav-links" role="list">
       <span class="site-nav-pill" aria-hidden="true"></span>
+      <a role="listitem" href="#clock" data-nav="clock">Clock</a>
       <a role="listitem" href="#live" data-nav="live">Live</a>
       <a role="listitem" href="#models" data-nav="models">Models</a>
       <a role="listitem" href="#track-record-card" data-nav="track-record-card">Record</a>
@@ -135,6 +136,64 @@
     </div>
   </section>
 
+  <section id="clock">
+    <h2 class="plate">Cycle clock</h2>
+    <div class="chart-card" id="position-card">
+      <p class="chart-headline" id="cycle-sentence">Loading the cycle clock&hellip;</p>
+      <div class="cycle-figures" id="cycle-figures"></div>
+      <p class="chart-caption numeral" id="cycle-phase"></p>
+      <details class="info-disclosure">
+        <summary>How this phase is decided</summary>
+        <div class="info-panel" id="cycle-rules">
+          <p>The phase is computed from daily closes and the same 70% / 50% ZigZag that admits cycle tops. A top is confirmed only after a later close at least 70% below it. A trough is designated only after that, and only once the lowest close since the high has gone 60 sessions with no lower close. Until then the next top window is not computable. The halving-to-peak span is a second clock and is not averaged in. The stepped multiple is a description of the last three spans, not a forecast and not a dollar price.</p>
+          <p class="info-source">Source: <code>data/cycle_clock.json</code>, rebuilt from <code>data/history/price_daily.json</code>. No holdings.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="chart-card" id="cycle-clock-card">
+      <div class="chart-plate">
+        <div class="chart-plate-heading">
+          <h3>Days since the high</h3>
+        </div>
+      </div>
+      <p class="chart-job">Each line is a bear, aligned on its own high. The band is where the last three confirmed lows landed. The bright line is this era, and it is not a confirmed top.</p>
+      <div id="cycle-clock-chart" class="chart-canvas" tabindex="0" role="img" aria-label="Drawdown since each cycle high"></div>
+      <p class="chart-caption">Drawdown from the daily-close high. Sampled every 7 days. Three earlier bears are a rhyme, not a rule.</p>
+    </div>
+
+    <div class="chart-card" id="cycle-amplitude-card">
+      <h3>Amplitude</h3>
+      <div class="table-scroll">
+        <table class="cycle-tops-table" id="cycle-amplitude-table">
+          <thead>
+            <tr><th>From</th><th>To</th><th>Days</th><th>Multiple or drawdown</th><th>High confirmed</th></tr>
+          </thead>
+          <tbody id="cycle-amplitude-tbody"></tbody>
+        </table>
+      </div>
+      <p class="chart-plain-summary" id="cycle-amplitude-note"></p>
+    </div>
+
+    <div class="chart-card" id="cycle-window-card">
+      <h3>Next window</h3>
+      <p class="chart-plain-summary" id="cycle-window-copy">Loading&hellip;</p>
+    </div>
+
+    <div class="chart-card" id="cycle-desk-card">
+      <h3>Private desk</h3>
+      <p class="chart-job">Optional. Stored only in this browser. Nothing here is sent, and nothing here is part of the model.</p>
+      <form id="cycle-desk-form" autocomplete="off">
+        <label class="desk-label" for="desk-bands">Bands, USD, comma-separated</label>
+        <input class="desk-input numeral" id="desk-bands" type="text" inputmode="decimal" placeholder="leave empty, or type your own" />
+        <label class="desk-label" for="desk-coins">Coins, optional</label>
+        <input class="desk-input numeral" id="desk-coins" type="text" inputmode="decimal" placeholder="optional" />
+        <button class="chip-btn" id="desk-clear" type="button">Clear this browser</button>
+      </form>
+      <p class="chart-plain-summary" id="desk-out">No private bands stored.</p>
+    </div>
+  </section>
+
   <h2 class="plate" id="gauges-plate">Gauges</h2>
   <details class="info-disclosure">
     <summary>What do the status colors mean?</summary>
@@ -226,7 +285,7 @@
       </div>
       <div class="chart-plate-stats numeral" id="power-law-stats">&mdash;</div>
     </div>
-    <p class="chart-job" id="power-law-job">Where price has lived around the fitted line. Zoom chips change this chart only.</p>
+    <p class="chart-job" id="power-law-job">Where price has lived around the fitted line. This is the amplitude test, not the cycle clock. Zoom chips change this chart only.</p>
     <p class="chart-headline numeral" id="power-law-headline">&mdash;</p>
     <div class="info-panel" id="info-power-law" hidden>
       <p>A long-running model, published by Giovanni Santostasi, that fits Bitcoin's price history to a power-law curve: a straight line when both price and time are on log scales. Cruise is that fitted line.</p>
@@ -313,7 +372,7 @@
         <p class="info-source">Source: computed from this site's own historical price data, sliced at each halving-epoch boundary</p>
       </div>
       <div id="cycle-overlay-chart" class="chart-canvas" role="img" aria-label="Halving cycle overlay"></div>
-      <p class="chart-caption">Growth multiple since each halving-day price, log scale, so every cycle reads on one chart. Three earlier cycles are a tiny sample -- a rhyme, not a rule. <a href="#cycle-overlay-card" title="Link to this chart">#cycle</a></p>
+      <p class="chart-caption">Growth multiple since each halving-day price. This is the bull scorecard. The decision clock is <a href="#clock">days since the high</a>. Three earlier cycles are a tiny sample -- a rhyme, not a rule. <a href="#cycle-overlay-card" title="Link to this chart">#cycle</a></p>
     </div>
 
     <div class="chart-card" id="market-sentiment-card">
@@ -505,6 +564,7 @@
      the fold, mobile especially), so the ~340KB(gz) CDN script isn't in
      every visit's critical path. -->
 <script src="assets/model-math.js" defer></script>
+<script src="assets/cycle-desk.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/live.js" defer></script>
 <script src="assets/health.js" defer></script>

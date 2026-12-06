@@ -84,6 +84,25 @@
         }
       }
     },
+    "cycle_clock": {
+      "type": "object",
+      "required": [
+        "completed_pairs",
+        "trough_hold_sessions",
+        "trough_hold_sensitivity_sessions",
+        "bear_sample_days"
+      ],
+      "properties": {
+        "completed_pairs": { "type": "integer", "minimum": 1, "maximum": 6 },
+        "trough_hold_sessions": { "type": "integer", "minimum": 1 },
+        "trough_hold_sensitivity_sessions": {
+          "type": "array",
+          "items": { "type": "integer", "minimum": 1 },
+          "minItems": 1
+        },
+        "bear_sample_days": { "type": "integer", "minimum": 1 }
+      }
+    },
     "honesty": {
       "type": "object",
       "required": [

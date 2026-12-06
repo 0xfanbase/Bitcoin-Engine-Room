@@ -631,7 +631,7 @@
     const map = Object.fromEntries(
       links.map((a) => [a.getAttribute("data-nav"), a])
     );
-    const ids = ["live", "models", "track-record-card", "forecast", "health"];
+    const ids = ["live", "clock", "models", "track-record-card", "forecast", "health"];
     let activeId = null;
     let lockUntil = 0;
 

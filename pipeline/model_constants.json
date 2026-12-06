@@ -39,6 +39,13 @@
     "next_halving_est_date": "2028-04",
     "next_halving_height": 1050000
   },
+  "cycle_clock": {
+    "completed_pairs": 3,
+    "trough_hold_sessions": 60,
+    "trough_hold_sensitivity_sessions": [30, 90],
+    "bear_sample_days": 7,
+    "note": "Last N ZigZag pairs from price_daily.json, same 70/50 thresholds as cycle tops. A trough is designated only after the 70% rule has fired and the lowest close since that high has gone trough_hold_sessions with no lower close. 30 and 90 are shown beside 60 so the knob is visible. The halving-to-peak span is a second clock and is not averaged in. Changing any value here is a methodology change."
+  },
   "honesty": {
     "band_quantiles": {
       "outer": [

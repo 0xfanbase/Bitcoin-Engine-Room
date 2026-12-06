@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://0xfanbase.github.io/Bitcoin-Engine-Room/schemas/cycle_clock.schema.json",
+  "title": "cycle_clock.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "generated_at",
+    "as_of",
+    "phase",
+    "sentence",
+    "window_copy",
+    "amplitude_note",
+    "era_high",
+    "days_since_high",
+    "drawdown_pct",
+    "max_drawdown_pct",
+    "figures",
+    "peak_to_low",
+    "low_to_peak",
+    "halving_to_peak",
+    "top_window",
+    "clocks_disagree",
+    "trough_so_far",
+    "stepped_multiple_illustration",
+    "bears",
+    "rules"
+  ],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "generated_at": { "type": "string" },
+    "as_of": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "phase": {
+      "type": "string",
+      "enum": [
+        "insufficient_data",
+        "unconfirmed_early",
+        "unconfirmed_in_window",
+        "unconfirmed_past_window",
+        "confirmed_trough_open",
+        "trough_designated"
+      ]
+    },
+    "sentence": { "type": "string", "minLength": 20 },
+    "window_copy": { "type": "string", "minLength": 20 },
+    "amplitude_note": { "type": "string", "minLength": 10 },
+    "era_high": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["date", "price", "confirmed"],
+      "properties": {
+        "date": { "type": "string" },
+        "price": { "type": "number" },
+        "confirmed": { "type": "boolean" }
+      }
+    },
+    "days_since_high": { "type": "integer", "minimum": 0 },
+    "drawdown_pct": { "type": "number" },
+    "max_drawdown_pct": { "type": "number" },
+    "figures": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "value"],
+        "properties": {
+          "label": { "type": "string" },
+          "value": { "type": "string" }
+        }
+      }
+    },
+    "peak_to_low": { "$ref": "#/$defs/span" },
+    "low_to_peak": { "$ref": "#/$defs/span" },
+    "halving_to_peak": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min_days", "max_days", "samples", "next_halving_est_date", "window_start", "window_end"],
+      "properties": {
+        "min_days": { "type": ["integer", "null"] },
+        "max_days": { "type": ["integer", "null"] },
+        "samples": { "type": "array" },
+        "next_halving_est_date": { "type": ["string", "null"] },
+        "window_start": { "type": ["string", "null"] },
+        "window_end": { "type": ["string", "null"] }
+      }
+    },
+    "top_window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["computable"],
+      "properties": {
+        "computable": { "type": "boolean" },
+        "trough_date": { "type": "string" },
+        "start": { "type": "string" },
+        "end": { "type": "string" }
+      }
+    },
+    "clocks_disagree": { "type": ["boolean", "null"] },
+    "trough_so_far": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["date", "price", "sessions_after", "designated", "sensitivity"],
+      "properties": {
+        "date": { "type": "string" },
+        "price": { "type": "number" },
+        "sessions_after": { "type": "integer", "minimum": 0 },
+        "designated": { "type": "boolean" },
+        "sensitivity": {
+          "type": "object",
+          "additionalProperties": { "type": "boolean" }
+        }
+      }
+    },
+    "stepped_multiple_illustration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["n", "last_step_ratio", "multiple", "is_forecast"],
+      "properties": {
+        "n": { "type": "integer" },
+        "last_step_ratio": { "type": ["number", "null"] },
+        "multiple": { "type": ["number", "null"] },
+        "is_forecast": { "type": "boolean", "const": false }
+      }
+    },
+    "bears": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "peak_date", "is_current", "points"],
+        "properties": {
+          "label": { "type": "string" },
+          "peak_date": { "type": "string" },
+          "is_current": { "type": "boolean" },
+          "points": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": { "type": "number" }
+            }
+          }
+        }
+      }
+    },
+    "rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "drawdown_confirm_pct",
+        "recovery_confirm_pct",
+        "trough_hold_sessions",
+        "trough_hold_sensitivity_sessions",
+        "completed_pairs",
+        "bear_sample_days",
+        "note"
+      ],
+      "properties": {
+        "drawdown_confirm_pct": { "type": "number" },
+        "recovery_confirm_pct": { "type": "number" },
+        "trough_hold_sessions": { "type": "integer" },
+        "trough_hold_sensitivity_sessions": { "type": "array", "items": { "type": "integer" } },
+        "completed_pairs": { "type": "integer" },
+        "bear_sample_days": { "type": "integer" },
+        "note": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "span": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min_days", "max_days", "samples"],
+      "properties": {
+        "min_days": { "type": ["integer", "null"] },
+        "max_days": { "type": ["integer", "null"] },
+        "samples": { "type": "array" }
+      }
+    }
+  }
+}

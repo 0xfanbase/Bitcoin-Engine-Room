@@ -13,6 +13,18 @@ Model: `log10(price) = a + b * log10(d)`, where `d` = days since Bitcoin's genes
 - **Audit drift thresholds** are intentionally wider than the expected range: `b` triggers a WARN only outside `[5.4, 6.1]` (not right at the expected-range edges), because a single bad data point among ~5,800+ daily observations has negligible leverage on `b` — the audit's job is to catch bulk data corruption or a broken fit script, not to enforce the reference range as a hard gate. `R²` drop >0.01 day-over-day, or `b` moving >0.5% day-over-day, are the other drift signals (spec Section 11.3).
 - **Bands (±1σ, ±2σ) are descriptive envelopes, not confidence intervals.** Log-price residuals here are heavily autocorrelated across multi-year cycles, so standard confidence-interval interpretation doesn't apply — site copy must never call them "confidence bands."
 
+## Cycle clock (2026-12-06)
+
+`pipeline/cycle_clock.py` writes `data/cycle_clock.json`. It does not fit a new curve and it does not publish a price.
+
+- **Same ZigZag as cycle tops.** `cycle_top_drawdown_confirm_pct` (0.70) and `cycle_top_recovery_confirm_pct` (0.50). A top is confirmed only when a later close is at least 70% below it. The open high stays unconfirmed until that print.
+- **Spans are measured, then the last `completed_pairs` (3) are kept.** Confirmed peak-to-low on the committed history is 406, 364, 378 days. Low-to-next-high, including the still-unconfirmed 2025 high, is 1,067, 1,059, 1,050 days. Those counts are an output. Hardcoding them would fail `test_cycle_clock.py`.
+- **Phase.** `unconfirmed_early` / `unconfirmed_in_window` / `unconfirmed_past_window` while the 70% rule has not fired, split by whether days since the high are below, inside, or past the measured peak-to-low window. `confirmed_trough_open` once the rule has fired and the lowest close is younger than `trough_hold_sessions` (60). `trough_designated` only after those 60 sessions have no lower close. 30 and 90 are reported beside 60. None of these states is named a bottom.
+- **Next top window.** Designated trough date plus the measured low-to-high span. If no trough is designated, the field is `computable: false`. It is never a fixed month.
+- **Halving clock, separate.** Days from each halving to that epoch's confirmed cycle high (open epoch: its highest top, confirmed or not). Not the highest close in the epoch — the 2020 epoch's highest close was the pre-2024-halving print, which is a different fact from the 2021 peak. Added to the pinned `next_halving_est_date` (day 15). If both windows exist and do not overlap, `clocks_disagree` is true. They are not averaged.
+- **Stepped multiple.** Last span's multiple times the last step-down ratio. `is_forecast` is const false. No dollar price is attached.
+- **Private desk.** Bands typed on the page stay in `localStorage` under `ber.desk.v1`. The pipeline refuses to write the clock if the document contains holdings, a wallet, a ladder, or a price target.
+
 ## 4-year cycle overlay (spec Section 8.2)
 
 Halving dates and the next estimated halving are pinned in `model_constants.json` → `cycle_overlay`, sourced from the spec: `2012-11-28`, `2016-07-09`, `2020-05-11`, `2024-04-20`, next at height 1,050,000 (~2028-04).

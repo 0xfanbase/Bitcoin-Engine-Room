@@ -13,6 +13,10 @@ How to use this file: read the latest entry (top of the list) plus `CLAUDE.md` b
 
 ## Log
 
+### 2026-12-06 — Cycle clock in front of the models
+
+The page now opens on a cycle clock computed from daily closes (`pipeline/cycle_clock.py` → `data/cycle_clock.json`), using the same 70/50 ZigZag as cycle tops. The phase, the day count, and the drawdown are the first plate. The next top window stays blank until a trough is designated. The halving-to-peak span is shown beside it and not averaged in. A private desk can hold bands in the browser only; the audit fails if those words land in the clock file. The power-law corridor stays the amplitude test. Checked by `pipeline/tests/test_cycle_clock.py` and `tests/js/cycle-desk.test.cjs`.
+
 ### 2026-11-21 — Phone and desktop pass on the new Forecast reading
 
 The masthead no longer repeats the Forecast essay. It shows three centered lines: the model close and its date (so it is not confused with the live price), z and the residual percentile and the halving countdown, and whether the daily pipeline is OK. On a phone the corridor chips and the date lookup come before the chart, and the projection table scrolls inside the card instead of breaking the 5–95% range. Checked at 390px and 1280px, and the Playwright smoke passed on both.

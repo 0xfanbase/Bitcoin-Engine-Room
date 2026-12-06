@@ -335,6 +335,16 @@ def check_site_integrity() -> list[dict]:
             )
         )
 
+    clock_path = REPO_ROOT / "data" / "cycle_clock.json"
+    if not clock_path.exists():
+        findings.append(_finding("site_integrity", "FAIL", "data/cycle_clock.json missing"))
+    else:
+        blob = clock_path.read_text().lower()
+        for needle in ("holdings", "wallet", "trezor", "ladder", "price_target", "btc_stack"):
+            if needle in blob:
+                findings.append(_finding("site_integrity", "FAIL", f"cycle_clock.json contains forbidden token {needle}"))
+                break
+
     return findings
 
 
