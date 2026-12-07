@@ -1,62 +1,62 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:54:33Z",
+  "generated_at": "2026-12-07T20:05:04Z",
   "metrics": {
     "price_daily": {
       "source": "mempool_space",
       "status": "OK",
-      "latency_ms": 340.0,
+      "latency_ms": 549.4,
       "consecutive_failures": 0,
-      "last_success_date": "2026-12-06",
+      "last_success_date": "2026-12-07",
       "stale_since": null,
       "cross_source_variance_warn": false,
-      "last_date": "2026-12-06",
-      "last_value": 46502.0
+      "last_date": "2026-12-07",
+      "last_value": 47651.0
     },
     "hashrate_daily": {
       "source": "mempool_space",
       "status": "OK",
-      "latency_ms": 216.5,
+      "latency_ms": 342.2,
       "consecutive_failures": 0,
-      "last_success_date": "2026-12-06",
+      "last_success_date": "2026-12-07",
       "stale_since": null,
-      "last_date": "2026-12-06",
-      "last_value": 972.0659150788765
+      "last_date": "2026-12-07",
+      "last_value": 986.3235391809147
     },
     "difficulty_daily": {
       "source": "mempool_space",
       "status": "OK",
-      "latency_ms": 217.9,
+      "latency_ms": 341.5,
       "consecutive_failures": 0,
-      "last_success_date": "2026-12-06",
+      "last_success_date": "2026-12-07",
       "stale_since": null,
-      "last_date": "2026-12-06",
+      "last_date": "2026-12-07",
       "last_value": 145088938867954.3
     },
     "supply_daily": {
       "source": "blockchain_info",
       "status": "OK",
-      "latency_ms": 271.2,
+      "latency_ms": 196.2,
       "consecutive_failures": 0,
-      "last_success_date": "2026-12-06",
+      "last_success_date": "2026-12-07",
       "stale_since": null,
-      "last_date": "2026-12-06",
+      "last_date": "2026-12-07",
       "last_value": 20119925.0
     },
     "fng_daily": {
       "source": "alternative_me",
       "status": "OK",
-      "latency_ms": 232.7,
+      "latency_ms": 125.2,
       "consecutive_failures": 0,
-      "last_success_date": "2026-12-06",
+      "last_success_date": "2026-12-07",
       "stale_since": null,
-      "last_date": "2026-12-06",
-      "last_value": 8,
+      "last_date": "2026-12-07",
+      "last_value": 6,
       "last_classification": "Extreme Fear"
     }
   },
   "tip_height": {
-    "height": 979028,
-    "date": "2026-12-06"
+    "height": 979191,
+    "date": "2026-12-07"
   }
 }
