@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T20:05:08Z",
+  "generated_at": "2026-12-08T18:57:33Z",
   "reading": {
-    "as_of": "2026-12-07",
-    "models_generated_at": "2026-12-07T20:05:08Z",
-    "backtest_generated_at": "2026-12-07T20:05:08Z",
-    "spot": 47651.0,
-    "cruise": 144430.77,
-    "deviation_pct": -67.01,
-    "z_score": -1.599,
+    "as_of": "2026-12-08",
+    "models_generated_at": "2026-12-08T18:57:33Z",
+    "backtest_generated_at": "2026-12-08T18:57:33Z",
+    "spot": 47631.0,
+    "cruise": 144484.8,
+    "deviation_pct": -67.03,
+    "z_score": -1.6,
     "residual_percentile": 1.09,
     "noise_abs": 0.3,
     "bucket": {
@@ -98,18 +98,18 @@
       "quantile": 0.025,
       "n_origins": 156,
       "offset_log10": -0.732137,
-      "floor_price": 36236.02,
-      "cruise_price": 195559.08,
-      "in_sample_outer_offset_log10": -0.396093,
+      "floor_price": 36247.09,
+      "cruise_price": 195618.84,
+      "in_sample_outer_offset_log10": -0.396268,
       "note": "2.5th percentile of past 1-year log misses versus the Cruise line, priced off today's Cruise one year out. Fitted on the same walk-forward errors it summarizes. Does not replace Idle or P10."
     },
     "peak_stress": {
       "kind": "median_step_from_closed_era_sigma",
       "closed_era_sigma": [
-        4.0292,
-        3.4482,
+        4.0283,
+        3.4477,
         2.6888,
-        1.8683
+        1.8685
       ],
       "closed_era_dates": [
         "2011-06-11",
@@ -117,12 +117,12 @@
         "2017-12-17",
         "2021-03-14"
       ],
-      "median_step": -0.7594,
-      "stress_sigma": 1.1089,
+      "median_step": -0.7589,
+      "stress_sigma": 1.1096,
       "steps_strictly_down": true,
       "eval_date": "2028-04-15",
-      "cruise_price": 217011.69,
-      "stress_price": 468159.65,
+      "cruise_price": 216901.1,
+      "stress_price": 468196.09,
       "note": "Median step between successive closed-era peak sigmas, applied once to the last closed era and scored on today's fit. A scenario label, not a percentile. A decaying probability band was tested and rejected."
     }
   }
