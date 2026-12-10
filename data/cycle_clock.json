@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T21:34:38Z",
-  "as_of": "2026-12-09",
+  "generated_at": "2026-12-10T23:21:47Z",
+  "as_of": "2026-12-10",
   "phase": "unconfirmed_past_window",
   "era_high": {
     "date": "2025-10-07",
     "price": 124776.68,
     "confirmed": false
   },
-  "days_since_high": 428,
-  "drawdown_pct": 59.83,
+  "days_since_high": 429,
+  "drawdown_pct": 62.16,
   "max_drawdown_pct": 66.02,
   "figures": [
     {
       "label": "Day since the high",
-      "value": "428"
+      "value": "429"
     },
     {
       "label": "Drawdown from the high",
-      "value": "60%"
+      "value": "62%"
     },
     {
       "label": "Next top window",
@@ -125,7 +125,7 @@
   "trough_so_far": {
     "date": "2026-12-05",
     "price": 42403.0,
-    "sessions_after": 4,
+    "sessions_after": 5,
     "designated": false,
     "sensitivity": {
       "30": false,
@@ -1081,6 +1081,10 @@
         [
           428,
           -59.83
+        ],
+        [
+          429,
+          -62.16
         ]
       ]
     }
@@ -1098,7 +1102,7 @@
     "bear_sample_days": 7,
     "note": "Peak-to-low and low-to-high spans are the last completed_pairs ZigZag pairs from daily closes, using the same 70/50 thresholds as cycle tops. A trough is designated only after that 70% rule has fired and the lowest close since the high has held for trough_hold_sessions. The halving window is not averaged in. The stepped multiple is n of those pairs and is not a forecast."
   },
-  "sentence": "Era high 7 Oct 2025 ($124,777) is not a confirmed top. The 70% rule has not fired. Day 428 since that high. The last three confirmed lows landed on days 406, 364 and 378. Drawdown is 60%, against 77\u201385% at those lows. Next top: not computable until a trough is designated.",
-  "window_copy": "The trough clock is not computable: no trough has been designated. Designation requires the 70% top rule and then 60 sessions with no lower close. Sensitivity \u2014 30: not designated, 60: not designated, 90: not designated. Trough so far is 5 Dec 2026 at $42,403, 4 sessions after it. That is not a low. The halving clock is separate. The last three epoch highs printed 526, 547, 535 days after their halvings. Added to the pinned estimate 2028-04-15, that span is 2029-09-23\u20132029-10-14. It is not averaged with the trough clock. There is nothing to average, because the trough window does not exist yet.",
+  "sentence": "Era high 7 Oct 2025 ($124,777) is not a confirmed top. The 70% rule has not fired. Day 429 since that high. The last three confirmed lows landed on days 406, 364 and 378. Drawdown is 62%, against 77\u201385% at those lows. Next top: not computable until a trough is designated.",
+  "window_copy": "The trough clock is not computable: no trough has been designated. Designation requires the 70% top rule and then 60 sessions with no lower close. Sensitivity \u2014 30: not designated, 60: not designated, 90: not designated. Trough so far is 5 Dec 2026 at $42,403, 5 sessions after it. That is not a low. The halving clock is separate. The last three epoch highs printed 526, 547, 535 days after their halvings. Added to the pinned estimate 2028-04-15, that span is 2029-09-23\u20132029-10-14. It is not averaged with the trough clock. There is nothing to average, because the trough window does not exist yet.",
   "amplitude_note": "Low-to-next-high multiples on the last three measured spans: 112.09\u00d7, 20.90\u00d7, 7.92\u00d7. The last step was 0.38 of the one before it. Applying that step once more is 3.00\u00d7. n=3. Not a forecast. No dollar price is attached, because a multiple is not a target."
 }
