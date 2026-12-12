@@ -2,7 +2,7 @@
   "metric": "difficulty_daily",
   "unit": "raw_difficulty",
   "schema_version": 1,
-  "generated_at": "2026-12-11T23:51:03Z",
+  "generated_at": "2026-12-12T22:37:19Z",
   "series": [
     {
       "date": "2009-01-03",
@@ -32717,6 +32717,11 @@
     {
       "date": "2026-12-11",
       "value": 145088938867954.3,
+      "source": "mempool_space"
+    },
+    {
+      "date": "2026-12-12",
+      "value": 134676186573113.9,
       "source": "mempool_space"
     }
   ]

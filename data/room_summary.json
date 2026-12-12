@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T23:51:04Z",
+  "generated_at": "2026-12-12T22:37:21Z",
   "reading": {
-    "as_of": "2026-12-11",
-    "models_generated_at": "2026-12-11T23:51:04Z",
-    "backtest_generated_at": "2026-12-11T23:51:05Z",
-    "spot": 46914.0,
-    "cruise": 144648.46,
-    "deviation_pct": -67.57,
-    "z_score": -1.623,
-    "residual_percentile": 1.04,
+    "as_of": "2026-12-12",
+    "models_generated_at": "2026-12-12T22:37:21Z",
+    "backtest_generated_at": "2026-12-12T22:37:21Z",
+    "spot": 48110.0,
+    "cruise": 144703.04,
+    "deviation_pct": -66.75,
+    "z_score": -1.587,
+    "residual_percentile": 1.17,
     "noise_abs": 0.3,
     "bucket": {
       "z_low": -99.0,
@@ -98,18 +98,18 @@
       "quantile": 0.025,
       "n_origins": 156,
       "offset_log10": -0.732137,
-      "floor_price": 36281.22,
-      "cruise_price": 195803.03,
-      "in_sample_outer_offset_log10": -0.397418,
+      "floor_price": 36292.24,
+      "cruise_price": 195862.47,
+      "in_sample_outer_offset_log10": -0.3975,
       "note": "2.5th percentile of past 1-year log misses versus the Cruise line, priced off today's Cruise one year out. Fitted on the same walk-forward errors it summarizes. Does not replace Idle or P10."
     },
     "peak_stress": {
       "kind": "median_step_from_closed_era_sigma",
       "closed_era_sigma": [
-        4.0255,
-        3.4463,
+        4.0246,
+        3.4458,
         2.6886,
-        1.8692
+        1.8695
       ],
       "closed_era_dates": [
         "2011-06-11",
@@ -117,12 +117,12 @@
         "2017-12-17",
         "2021-03-14"
       ],
-      "median_step": -0.7577,
-      "stress_sigma": 1.1115,
+      "median_step": -0.7572,
+      "stress_sigma": 1.1123,
       "steps_strictly_down": true,
       "eval_date": "2028-04-15",
-      "cruise_price": 216575.33,
-      "stress_price": 468247.04,
+      "cruise_price": 216464.74,
+      "stress_price": 468314.52,
       "note": "Median step between successive closed-era peak sigmas, applied once to the last closed era and scored on today's fit. A scenario label, not a percentile. A decaying probability band was tested and rejected."
     }
   }
