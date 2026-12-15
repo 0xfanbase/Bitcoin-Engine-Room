@@ -2,7 +2,7 @@
   "metric": "price_daily",
   "unit": "USD",
   "schema_version": 1,
-  "generated_at": "2026-12-13T22:06:00Z",
+  "generated_at": "2026-12-15T02:29:21Z",
   "series": [
     {
       "date": "2010-08-18",
@@ -29807,6 +29807,11 @@
     {
       "date": "2026-12-13",
       "value": 47827.0,
+      "source": "mempool_space"
+    },
+    {
+      "date": "2026-12-15",
+      "value": 45546.0,
       "source": "mempool_space"
     }
   ]
