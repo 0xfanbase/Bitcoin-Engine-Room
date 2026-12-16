@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T02:34:19Z",
+  "generated_at": "2026-12-16T17:29:42Z",
   "data_through": "2026-12-16",
   "method": {
     "origins": "first of every month from 2013-01-01, refit on data strictly before each origin",

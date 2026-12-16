@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T02:34:18Z",
+  "generated_at": "2026-12-16T17:29:41Z",
   "power_law": {
     "params": {
       "a": -16.147337,
@@ -12,13 +12,13 @@
       "n_points": 5963
     },
     "previous_params": {
-      "a": -16.148675,
-      "b": 5.583501,
-      "r_squared": 0.959841,
-      "sigma": 0.301397,
+      "a": -16.147337,
+      "b": 5.583093,
+      "r_squared": 0.959826,
+      "sigma": 0.301445,
       "fit_start_date": "2010-07-17",
       "genesis_date": "2009-01-03",
-      "n_points": 5962
+      "n_points": 5963
     },
     "current": {
       "date": "2026-12-16",

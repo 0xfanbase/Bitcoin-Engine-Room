@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T02:33:42Z",
+  "generated_at": "2026-12-16T17:29:40Z",
   "metrics": {
     "price_daily": {
       "source": "mempool_space",
@@ -56,7 +56,7 @@
     }
   },
   "tip_height": {
-    "height": 980355,
+    "height": 980441,
     "date": "2026-12-16"
   }
 }

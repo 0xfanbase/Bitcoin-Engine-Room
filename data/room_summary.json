@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T02:34:18Z",
+  "generated_at": "2026-12-16T17:29:41Z",
   "reading": {
     "as_of": "2026-12-16",
-    "models_generated_at": "2026-12-16T02:34:18Z",
-    "backtest_generated_at": "2026-12-16T02:34:19Z",
+    "models_generated_at": "2026-12-16T17:29:41Z",
+    "backtest_generated_at": "2026-12-16T17:29:42Z",
     "spot": 44533.0,
     "cruise": 144981.36,
     "deviation_pct": -69.28,
