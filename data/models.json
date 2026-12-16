@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T02:29:24Z",
+  "generated_at": "2026-12-16T02:34:18Z",
   "power_law": {
     "params": {
+      "a": -16.147337,
+      "b": 5.583093,
+      "r_squared": 0.959826,
+      "sigma": 0.301445,
+      "fit_start_date": "2010-07-17",
+      "genesis_date": "2009-01-03",
+      "n_points": 5963
+    },
+    "previous_params": {
       "a": -16.148675,
       "b": 5.583501,
       "r_squared": 0.959841,
@@ -11,22 +20,13 @@
       "genesis_date": "2009-01-03",
       "n_points": 5962
     },
-    "previous_params": {
-      "a": -16.149988,
-      "b": 5.583902,
-      "r_squared": 0.959854,
-      "sigma": 0.301352,
-      "fit_start_date": "2010-07-17",
-      "genesis_date": "2009-01-03",
-      "n_points": 5961
-    },
     "current": {
-      "date": "2026-12-15",
-      "price": 45546.0,
-      "trend_price": 144931.7,
-      "deviation_pct": -68.57,
-      "z_score": -1.6679,
-      "residual_percentile": 0.97
+      "date": "2026-12-16",
+      "price": 44533.0,
+      "trend_price": 144981.36,
+      "deviation_pct": -69.28,
+      "z_score": -1.7006,
+      "residual_percentile": 0.94
     },
     "bands": {
       "floor_label": "Idle",
@@ -42,12 +42,12 @@
         0.84
       ],
       "outer_offsets_log10": [
-        -0.398047,
-        0.718245
+        -0.398128,
+        0.718249
       ],
       "inner_offsets_log10": [
-        -0.28899,
-        0.322357
+        -0.288998,
+        0.322492
       ],
       "in_sample_coverage": {
         "outer": 0.9497,
@@ -58,43 +58,43 @@
     "projections": [
       {
         "date": "2027-01-01",
-        "floor": 58802.71,
-        "inner_low": 75588.18,
-        "trend": 147042.9,
-        "inner_high": 308888.28,
-        "ceiling": 768579.06,
-        "trend_low": 106962.34,
-        "trend_high": 206704.0
+        "floor": 58761.69,
+        "inner_low": 75548.25,
+        "trend": 146967.9,
+        "inner_high": 308826.38,
+        "ceiling": 768194.2,
+        "trend_low": 106887.12,
+        "trend_high": 206518.7
       },
       {
         "date": "2028-01-01",
-        "floor": 79517.96,
-        "inner_low": 102216.68,
-        "trend": 198843.75,
-        "inner_high": 417704.66,
-        "ceiling": 1039337.12,
-        "trend_low": 141974.04,
-        "trend_high": 283810.29
+        "floor": 79460.74,
+        "inner_low": 102160.42,
+        "trend": 198737.94,
+        "inner_high": 417611.73,
+        "ceiling": 1038793.74,
+        "trend_low": 141913.06,
+        "trend_high": 283538.57
       },
       {
         "date": "2030-01-01",
-        "floor": 139125.15,
-        "inner_low": 178838.98,
-        "trend": 347898.35,
-        "inner_high": 730818.87,
-        "ceiling": 1818431.19,
-        "trend_low": 241456.41,
-        "trend_high": 510261.92
+        "floor": 139019.35,
+        "inner_low": 178733.25,
+        "trend": 347699.0,
+        "inner_high": 730626.37,
+        "ceiling": 1817406.09,
+        "trend_low": 241284.28,
+        "trend_high": 509498.87
       },
       {
         "date": "2035-01-01",
-        "floor": 458533.43,
-        "inner_low": 589423.63,
-        "trend": 1146615.29,
-        "inner_high": 2408657.84,
-        "ceiling": 5993247.74,
-        "trend_low": 728274.32,
-        "trend_high": 1778367.59
+        "floor": 458144.76,
+        "inner_low": 589023.75,
+        "trend": 1145858.26,
+        "inner_high": 2407813.29,
+        "ceiling": 5989346.53,
+        "trend_low": 728489.75,
+        "trend_high": 1775284.11
       }
     ],
     "trend_uncertainty": {
@@ -107,378 +107,378 @@
         50,
         95
       ],
-      "b_low": 5.214976,
-      "b_high": 5.886754,
+      "b_low": 5.215096,
+      "b_high": 5.886127,
       "fan": [
         {
-          "day": 6555.0,
-          "low": 5.023219,
-          "mid": 5.162423,
-          "high": 5.308751
+          "day": 6556.0,
+          "low": 5.023268,
+          "mid": 5.162375,
+          "high": 5.308752
         },
         {
-          "day": 6622.21,
-          "low": 5.046875,
-          "mid": 5.186993,
-          "high": 5.334736
+          "day": 6623.2,
+          "low": 5.04673,
+          "mid": 5.186932,
+          "high": 5.334722
         },
         {
-          "day": 6690.11,
-          "low": 5.070496,
-          "mid": 5.211563,
-          "high": 5.360721
+          "day": 6691.08,
+          "low": 5.070544,
+          "mid": 5.211488,
+          "high": 5.360692
         },
         {
-          "day": 6758.71,
-          "low": 5.094116,
-          "mid": 5.236242,
-          "high": 5.386706
+          "day": 6759.67,
+          "low": 5.094154,
+          "mid": 5.236044,
+          "high": 5.386662
         },
         {
-          "day": 6828.01,
-          "low": 5.117124,
-          "mid": 5.261357,
-          "high": 5.412691
+          "day": 6828.95,
+          "low": 5.116672,
+          "mid": 5.261132,
+          "high": 5.412633
         },
         {
-          "day": 6898.02,
-          "low": 5.139359,
-          "mid": 5.286356,
-          "high": 5.438676
+          "day": 6898.94,
+          "low": 5.139167,
+          "mid": 5.286187,
+          "high": 5.438603
         },
         {
-          "day": 6968.75,
-          "low": 5.162882,
-          "mid": 5.311621,
-          "high": 5.464652
+          "day": 6969.66,
+          "low": 5.163012,
+          "mid": 5.311367,
+          "high": 5.464571
         },
         {
-          "day": 7040.21,
-          "low": 5.186751,
-          "mid": 5.33658,
-          "high": 5.490289
+          "day": 7041.09,
+          "low": 5.186882,
+          "mid": 5.336184,
+          "high": 5.490141
         },
         {
-          "day": 7112.4,
-          "low": 5.210631,
-          "mid": 5.361082,
-          "high": 5.516009
+          "day": 7113.26,
+          "low": 5.210752,
+          "mid": 5.360714,
+          "high": 5.51605
         },
         {
-          "day": 7185.32,
-          "low": 5.23451,
-          "mid": 5.385905,
-          "high": 5.54236
+          "day": 7186.17,
+          "low": 5.234622,
+          "mid": 5.385558,
+          "high": 5.542387
         },
         {
-          "day": 7259.0,
-          "low": 5.258389,
-          "mid": 5.410849,
-          "high": 5.568601
+          "day": 7259.83,
+          "low": 5.258492,
+          "mid": 5.410486,
+          "high": 5.568291
         },
         {
-          "day": 7333.43,
-          "low": 5.282269,
-          "mid": 5.435793,
-          "high": 5.59452
+          "day": 7334.24,
+          "low": 5.282362,
+          "mid": 5.435415,
+          "high": 5.594177
         },
         {
-          "day": 7408.62,
-          "low": 5.305956,
-          "mid": 5.460381,
-          "high": 5.620422
+          "day": 7409.41,
+          "low": 5.305888,
+          "mid": 5.460218,
+          "high": 5.620063
         },
         {
-          "day": 7484.59,
-          "low": 5.328748,
-          "mid": 5.484692,
-          "high": 5.646324
+          "day": 7485.36,
+          "low": 5.328671,
+          "mid": 5.484753,
+          "high": 5.645949
         },
         {
-          "day": 7561.33,
-          "low": 5.351541,
-          "mid": 5.508386,
-          "high": 5.672225
+          "day": 7562.08,
+          "low": 5.351454,
+          "mid": 5.508754,
+          "high": 5.671835
         },
         {
-          "day": 7638.86,
-          "low": 5.374333,
-          "mid": 5.532576,
-          "high": 5.698127
+          "day": 7639.59,
+          "low": 5.374237,
+          "mid": 5.532836,
+          "high": 5.697721
         },
         {
-          "day": 7717.19,
-          "low": 5.397125,
-          "mid": 5.557175,
-          "high": 5.724029
+          "day": 7717.9,
+          "low": 5.39702,
+          "mid": 5.557336,
+          "high": 5.723607
         },
         {
-          "day": 7796.32,
-          "low": 5.419918,
-          "mid": 5.582258,
-          "high": 5.74993
+          "day": 7797.0,
+          "low": 5.419803,
+          "mid": 5.582382,
+          "high": 5.749494
         },
         {
-          "day": 7876.26,
-          "low": 5.44271,
-          "mid": 5.606862,
-          "high": 5.775832
+          "day": 7876.92,
+          "low": 5.442586,
+          "mid": 5.607079,
+          "high": 5.77538
         },
         {
-          "day": 7957.02,
-          "low": 5.465502,
-          "mid": 5.631806,
-          "high": 5.801734
+          "day": 7957.66,
+          "low": 5.465369,
+          "mid": 5.632067,
+          "high": 5.801266
         },
         {
-          "day": 8038.61,
-          "low": 5.488295,
-          "mid": 5.656967,
-          "high": 5.827635
+          "day": 8039.22,
+          "low": 5.488152,
+          "mid": 5.657054,
+          "high": 5.827152
         },
         {
-          "day": 8121.03,
-          "low": 5.511087,
-          "mid": 5.682128,
-          "high": 5.853537
+          "day": 8121.62,
+          "low": 5.510935,
+          "mid": 5.682146,
+          "high": 5.853038
         },
         {
-          "day": 8204.3,
-          "low": 5.53388,
-          "mid": 5.707289,
-          "high": 5.879439
+          "day": 8204.86,
+          "low": 5.533718,
+          "mid": 5.707297,
+          "high": 5.878924
         },
         {
-          "day": 8288.42,
-          "low": 5.556672,
-          "mid": 5.73245,
-          "high": 5.905332
+          "day": 8288.96,
+          "low": 5.556501,
+          "mid": 5.732448,
+          "high": 5.904811
         },
         {
-          "day": 8373.41,
-          "low": 5.579464,
-          "mid": 5.757385,
-          "high": 5.931225
+          "day": 8373.92,
+          "low": 5.579284,
+          "mid": 5.757273,
+          "high": 5.930697
         },
         {
-          "day": 8459.27,
-          "low": 5.602257,
-          "mid": 5.782114,
-          "high": 5.957119
+          "day": 8459.75,
+          "low": 5.602067,
+          "mid": 5.781991,
+          "high": 5.956575
         },
         {
-          "day": 8546.01,
-          "low": 5.625049,
-          "mid": 5.806843,
-          "high": 5.983012
+          "day": 8546.46,
+          "low": 5.62485,
+          "mid": 5.80671,
+          "high": 5.982453
         },
         {
-          "day": 8633.63,
-          "low": 5.647842,
-          "mid": 5.831898,
-          "high": 6.008905
+          "day": 8634.06,
+          "low": 5.647633,
+          "mid": 5.831873,
+          "high": 6.008331
         },
         {
-          "day": 8722.16,
-          "low": 5.670634,
-          "mid": 5.856835,
-          "high": 6.034798
+          "day": 8722.56,
+          "low": 5.670416,
+          "mid": 5.857053,
+          "high": 6.034209
         },
         {
-          "day": 8811.59,
-          "low": 5.693428,
-          "mid": 5.881772,
-          "high": 6.060692
+          "day": 8811.96,
+          "low": 5.693199,
+          "mid": 5.881981,
+          "high": 6.060086
         },
         {
-          "day": 8901.94,
-          "low": 5.716266,
-          "mid": 5.906933,
-          "high": 6.086585
+          "day": 8902.28,
+          "low": 5.716027,
+          "mid": 5.906788,
+          "high": 6.085964
         },
         {
-          "day": 8993.22,
-          "low": 5.739105,
-          "mid": 5.931998,
-          "high": 6.112478
+          "day": 8993.53,
+          "low": 5.738856,
+          "mid": 5.931815,
+          "high": 6.111842
         },
         {
-          "day": 9085.43,
-          "low": 5.761943,
-          "mid": 5.956756,
-          "high": 6.138371
+          "day": 9085.71,
+          "low": 5.761686,
+          "mid": 5.956691,
+          "high": 6.13772
         },
         {
-          "day": 9178.59,
-          "low": 5.784782,
-          "mid": 5.981478,
-          "high": 6.164265
+          "day": 9178.84,
+          "low": 5.784515,
+          "mid": 5.981252,
+          "high": 6.163598
         },
         {
-          "day": 9272.7,
-          "low": 5.808151,
-          "mid": 6.005629,
-          "high": 6.190158
+          "day": 9272.92,
+          "low": 5.807763,
+          "mid": 6.005393,
+          "high": 6.189476
         },
         {
-          "day": 9367.78,
-          "low": 5.831989,
-          "mid": 6.029781,
-          "high": 6.216051
+          "day": 9367.96,
+          "low": 5.831609,
+          "mid": 6.029533,
+          "high": 6.215353
         },
         {
-          "day": 9463.84,
-          "low": 5.854884,
-          "mid": 6.053933,
-          "high": 6.241944
+          "day": 9463.98,
+          "low": 5.855049,
+          "mid": 6.053673,
+          "high": 6.241231
         },
         {
-          "day": 9560.87,
-          "low": 5.878641,
-          "mid": 6.078085,
-          "high": 6.267802
+          "day": 9560.98,
+          "low": 5.878795,
+          "mid": 6.078049,
+          "high": 6.267109
         },
         {
-          "day": 9658.91,
-          "low": 5.902398,
-          "mid": 6.102547,
-          "high": 6.293627
+          "day": 9658.98,
+          "low": 5.902542,
+          "mid": 6.102588,
+          "high": 6.292987
         },
         {
-          "day": 9757.95,
-          "low": 5.926156,
-          "mid": 6.127487,
-          "high": 6.319452
+          "day": 9757.98,
+          "low": 5.926306,
+          "mid": 6.127318,
+          "high": 6.318865
         },
         {
           "day": 9858.0,
-          "low": 5.949935,
-          "mid": 6.152443,
-          "high": 6.345277
+          "low": 5.950081,
+          "mid": 6.152298,
+          "high": 6.344743
         }
       ]
     },
     "scenario": {
       "label": "since-2017 fit",
       "fit_start_date": "2017-01-01",
-      "a": -13.148787,
-      "b": 4.770683,
-      "sigma": 0.215257,
-      "n_points": 3634
+      "a": -13.142567,
+      "b": 4.768955,
+      "sigma": 0.215335,
+      "n_points": 3635
     },
     "short_term": {
       "method": "trend_plus_ar1_residual",
       "sample_days": 30,
-      "phi": 0.889095,
+      "phi": 0.889085,
       "half_life_days": 176.9,
       "path": [
         {
-          "date": "2027-01-14",
-          "day": 6585,
-          "center": 53122.19,
-          "inner_low": 38635.16,
-          "inner_high": 73041.44,
-          "outer_low": 28459.1,
-          "outer_high": 99158.71
+          "date": "2027-01-15",
+          "day": 6586,
+          "center": 52072.74,
+          "inner_low": 37871.96,
+          "inner_high": 71598.36,
+          "outer_low": 27896.96,
+          "outer_high": 97199.49
         },
         {
-          "date": "2027-02-13",
-          "day": 6615,
-          "center": 61075.66,
-          "inner_low": 39885.86,
-          "inner_high": 93522.76,
-          "outer_low": 26495.48,
-          "outer_high": 140787.65
+          "date": "2027-02-14",
+          "day": 6616,
+          "center": 60004.27,
+          "inner_low": 39186.35,
+          "inner_high": 91881.8,
+          "outer_low": 26030.91,
+          "outer_high": 138316.79
         },
         {
-          "date": "2027-03-15",
-          "day": 6645,
-          "center": 69328.67,
-          "inner_low": 42265.41,
-          "inner_high": 113721.01,
-          "outer_low": 26281.76,
-          "outer_high": 182882.18
+          "date": "2027-03-16",
+          "day": 6646,
+          "center": 68249.12,
+          "inner_low": 41607.58,
+          "inner_high": 111949.37,
+          "outer_low": 25872.88,
+          "outer_high": 180031.84
         },
         {
-          "date": "2027-04-14",
-          "day": 6675,
-          "center": 77807.31,
-          "inner_low": 45199.86,
-          "inner_high": 133937.96,
-          "outer_low": 26834.23,
-          "outer_high": 225606.51
+          "date": "2027-04-15",
+          "day": 6676,
+          "center": 76732.16,
+          "inner_low": 44575.75,
+          "inner_high": 132085.83,
+          "outer_low": 26463.97,
+          "outer_high": 222484.56
         },
         {
-          "date": "2027-05-14",
-          "day": 6705,
-          "center": 86443.66,
-          "inner_low": 48475.1,
-          "inner_high": 154151.41,
-          "outer_low": 27819.73,
-          "outer_high": 268604.52
+          "date": "2027-05-15",
+          "day": 6706,
+          "center": 85384.04,
+          "inner_low": 47881.54,
+          "inner_high": 152259.82,
+          "outer_low": 27479.44,
+          "outer_high": 265305.1
         },
         {
-          "date": "2027-06-13",
-          "day": 6735,
-          "center": 95177.34,
-          "inner_low": 51979.55,
-          "inner_high": 174274.8,
-          "outer_low": 29083.02,
-          "outer_high": 311478.16
+          "date": "2027-06-14",
+          "day": 6736,
+          "center": 94142.75,
+          "inner_low": 51415.35,
+          "inner_high": 172377.67,
+          "outer_low": 28767.79,
+          "outer_high": 308082.72
         },
         {
-          "date": "2027-07-13",
-          "day": 6765,
-          "center": 103956.24,
-          "inner_low": 55643.34,
-          "inner_high": 194217.32,
-          "outer_low": 30537.49,
-          "outer_high": 353889.62
+          "date": "2027-07-14",
+          "day": 6766,
+          "center": 102954.54,
+          "inner_low": 55108.19,
+          "inner_high": 192342.31,
+          "outer_low": 30244.33,
+          "outer_high": 350466.9
         },
         {
-          "date": "2027-08-12",
-          "day": 6795,
-          "center": 112736.78,
-          "inner_low": 59417.78,
-          "inner_high": 213902.01,
-          "outer_low": 32128.7,
-          "outer_high": 395583.46
+          "date": "2027-08-13",
+          "day": 6796,
+          "center": 111774.18,
+          "inner_low": 58911.66,
+          "inner_high": 212071.23,
+          "outer_low": 31855.66,
+          "outer_high": 392189.88
         },
         {
-          "date": "2027-09-11",
-          "day": 6825,
-          "center": 121483.66,
-          "inner_low": 63266.74,
-          "inner_high": 233270.74,
-          "outer_low": 33819.47,
-          "outer_high": 436384.16
+          "date": "2027-09-12",
+          "day": 6826,
+          "center": 120564.89,
+          "inner_low": 62789.68,
+          "inner_high": 231501.29,
+          "outer_low": 33565.18,
+          "outer_high": 433064.59
         },
         {
-          "date": "2027-10-11",
-          "day": 6855,
-          "center": 130169.39,
-          "inner_low": 67162.64,
-          "inner_high": 252284.18,
-          "outer_low": 35582.94,
-          "outer_high": 476185.23
+          "date": "2027-10-12",
+          "day": 6856,
+          "center": 129297.8,
+          "inner_low": 66714.55,
+          "inner_high": 250588.81,
+          "outer_low": 35346.37,
+          "outer_high": 472974.17
         },
         {
-          "date": "2027-11-10",
-          "day": 6885,
-          "center": 138773.59,
-          "inner_low": 71084.16,
-          "inner_high": 270919.85,
-          "outer_low": 37399.01,
-          "outer_high": 514936.26
+          "date": "2027-11-11",
+          "day": 6886,
+          "center": 137951.31,
+          "inner_low": 70664.79,
+          "inner_high": 269307.59,
+          "outer_low": 37179.3,
+          "outer_high": 511859.12
         },
         {
-          "date": "2027-12-10",
-          "day": 6915,
-          "center": 147282.17,
-          "inner_low": 75014.96,
-          "inner_high": 289169.5,
-          "outer_low": 39252.35,
-          "outer_high": 552630.3
+          "date": "2027-12-11",
+          "day": 6916,
+          "center": 146510.3,
+          "inner_low": 74623.85,
+          "inner_high": 287646.21,
+          "outer_low": 39048.72,
+          "outer_high": 549704.82
         }
       ]
     },
@@ -1323,89 +1323,89 @@
       {
         "date": "2011-06-11",
         "price": 33.8,
-        "sigma_vs_trend": 4.0226,
+        "sigma_vs_trend": 4.0215,
         "kind": "confirmed_top",
         "confirmed": true
       },
       {
         "date": "2013-04-10",
         "price": 231.05,
-        "sigma_vs_trend": 2.2783,
+        "sigma_vs_trend": 2.2778,
         "kind": "confirmed_top",
         "confirmed": true
       },
       {
         "date": "2013-11-30",
         "price": 1133.95,
-        "sigma_vs_trend": 3.4448,
+        "sigma_vs_trend": 3.4442,
         "kind": "era_max_sigma",
         "confirmed": true
       },
       {
         "date": "2013-12-05",
         "price": 1136.9,
-        "sigma_vs_trend": 3.4261,
+        "sigma_vs_trend": 3.4256,
         "kind": "confirmed_top",
         "confirmed": true
       },
       {
         "date": "2017-12-17",
         "price": 19279.9,
-        "sigma_vs_trend": 2.6885,
+        "sigma_vs_trend": 2.6884,
         "kind": "confirmed_top",
         "confirmed": true
       },
       {
         "date": "2021-03-14",
         "price": 61258.73,
-        "sigma_vs_trend": 1.8699,
+        "sigma_vs_trend": 1.8701,
         "kind": "era_max_sigma",
         "confirmed": true
       },
       {
         "date": "2021-11-09",
         "price": 67562.17,
-        "sigma_vs_trend": 1.5887,
+        "sigma_vs_trend": 1.589,
         "kind": "confirmed_top",
         "confirmed": true
       },
       {
         "date": "2024-12-17",
         "price": 106059.49,
-        "sigma_vs_trend": 0.4972,
+        "sigma_vs_trend": 0.4978,
         "kind": "era_max_sigma",
         "confirmed": false,
-        "drawdown_so_far_pct": 57.06
+        "drawdown_so_far_pct": 58.01
       },
       {
         "date": "2025-10-07",
         "price": 124776.68,
-        "sigma_vs_trend": 0.3354,
+        "sigma_vs_trend": 0.336,
         "kind": "current_era_high",
         "confirmed": false,
-        "drawdown_so_far_pct": 63.5
+        "drawdown_so_far_pct": 64.31
       }
     ],
     "cycle_top_era_maxima_sigma": [
       {
         "date": "2011-06-11",
-        "sigma_vs_trend": 4.0226
+        "sigma_vs_trend": 4.0215
       },
       {
         "date": "2013-11-30",
-        "sigma_vs_trend": 3.4448
+        "sigma_vs_trend": 3.4442
       },
       {
         "date": "2017-12-17",
-        "sigma_vs_trend": 2.6885
+        "sigma_vs_trend": 2.6884
       },
       {
         "date": "2021-03-14",
-        "sigma_vs_trend": 1.8699
+        "sigma_vs_trend": 1.8701
       },
       {
         "date": "2024-12-17",
-        "sigma_vs_trend": 0.4972
+        "sigma_vs_trend": 0.4978
       }
     ]
   },
@@ -10736,7 +10736,8 @@
           965,
           966,
           967,
-          969
+          969,
+          970
         ],
         "pct_performance": [
           0.0,
@@ -11706,15 +11707,16 @@
           -26.49,
           -24.62,
           -25.06,
-          -28.64
+          -28.64,
+          -30.22
         ]
       }
     ],
     "current_epoch": {
       "halving_date": "2024-04-20",
-      "days_into_epoch": 969,
-      "pct_complete_of_avg_epoch": 66.3,
-      "pct_performance": -28.64,
+      "days_into_epoch": 970,
+      "pct_complete_of_avg_epoch": 66.4,
+      "pct_performance": -30.22,
       "cycle_percentile_vs_prior_epochs": 0.0
     },
     "halving_dates": [
@@ -11727,11 +11729,11 @@
   },
   "mayer_multiple": {
     "current": {
-      "date": "2026-12-15",
-      "price": 45546.0,
-      "sma_200d": 69695.49,
-      "multiple": 0.6535,
-      "percentile": 5.5
+      "date": "2026-12-16",
+      "price": 44533.0,
+      "sma_200d": 69550.21,
+      "multiple": 0.6403,
+      "percentile": 4.9
     },
     "series": [
       {
@@ -34785,15 +34787,19 @@
       {
         "date": "2026-12-15",
         "value": 0.6535
+      },
+      {
+        "date": "2026-12-16",
+        "value": 0.6403
       }
     ]
   },
   "wma_200": {
     "current": {
-      "date": "2026-12-15",
-      "price": 45546.0,
-      "wma_200w": 68582.48,
-      "distance_pct": -33.59
+      "date": "2026-12-16",
+      "price": 44533.0,
+      "wma_200w": 68577.41,
+      "distance_pct": -35.06
     },
     "series": [
       {
@@ -38715,10 +38721,10 @@
         "distance_pct": -30.16
       },
       {
-        "date": "2026-12-15",
-        "price": 45546.0,
-        "wma_200w": 68582.48,
-        "distance_pct": -33.59
+        "date": "2026-12-16",
+        "price": 44533.0,
+        "wma_200w": 68577.41,
+        "distance_pct": -35.06
       }
     ]
   }

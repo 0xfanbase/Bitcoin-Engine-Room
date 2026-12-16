@@ -2,7 +2,7 @@
   "metric": "supply_daily",
   "unit": "BTC",
   "schema_version": 1,
-  "generated_at": "2026-12-15T02:29:23Z",
+  "generated_at": "2026-12-16T02:34:17Z",
   "series": [
     {
       "date": "2009-01-03",
@@ -32748,6 +32748,11 @@
       "date": "2026-12-15",
       "value": 20119925.0,
       "source": "blockchain_info"
+    },
+    {
+      "date": "2026-12-16",
+      "value": 20126112.5,
+      "source": "computed_subsidy_schedule"
     }
   ]
 }

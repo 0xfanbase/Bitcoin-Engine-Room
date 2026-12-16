@@ -2,7 +2,7 @@
   "metric": "fng_daily",
   "unit": "index_0_100",
   "schema_version": 1,
-  "generated_at": "2026-12-15T02:29:23Z",
+  "generated_at": "2026-12-16T02:34:18Z",
   "series": [
     {
       "date": "2018-02-01",
@@ -19405,6 +19405,12 @@
     {
       "date": "2026-12-15",
       "value": 5,
+      "classification": "Extreme Fear",
+      "source": "alternative_me"
+    },
+    {
+      "date": "2026-12-16",
+      "value": 6,
       "classification": "Extreme Fear",
       "source": "alternative_me"
     }
