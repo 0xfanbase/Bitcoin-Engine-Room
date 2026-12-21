@@ -647,3 +647,23 @@ Suggested fix: (fill in during the next /improve pass)
 Source: audit-auto
 Description: 2 gap(s) in daily series, first at 2026-11-30 -> 2026-12-02
 Suggested fix: (fill in during the next /improve pass)
+
+### [audit] continuity (price_daily) -- WARN (2026-12-21)
+Source: audit-auto
+Description: 2 gap(s) in daily series, first at 2026-11-30 -> 2026-12-02
+Suggested fix: (fill in during the next /improve pass)
+
+### [audit] continuity (hashrate_daily) -- WARN (2026-12-21)
+Source: audit-auto
+Description: 2 gap(s) in daily series, first at 2026-11-30 -> 2026-12-02
+Suggested fix: (fill in during the next /improve pass)
+
+### [audit] continuity (supply_daily) -- WARN (2026-12-21)
+Source: audit-auto
+Description: 2 gap(s) in daily series, first at 2026-11-30 -> 2026-12-02
+Suggested fix: (fill in during the next /improve pass)
+
+### [audit] continuity (fng_daily) -- WARN (2026-12-21)
+Source: audit-auto
+Description: 2 gap(s) in daily series, first at 2026-11-30 -> 2026-12-02
+Suggested fix: (fill in during the next /improve pass)
