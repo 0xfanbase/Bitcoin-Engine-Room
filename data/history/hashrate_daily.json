@@ -2,7 +2,7 @@
   "metric": "hashrate_daily",
   "unit": "EH/s",
   "schema_version": 1,
-  "generated_at": "2026-12-21T15:59:10Z",
+  "generated_at": "2026-12-22T14:29:54Z",
   "series": [
     {
       "date": "2009-01-03",
@@ -32762,6 +32762,11 @@
     {
       "date": "2026-12-21",
       "value": 895.7267349471969,
+      "source": "mempool_space"
+    },
+    {
+      "date": "2026-12-22",
+      "value": 862.4741358116886,
       "source": "mempool_space"
     }
   ]
