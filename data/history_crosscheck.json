@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-26T17:14:03Z",
+  "generated_at": "2026-12-25T14:12:31Z",
   "reference_source": "bitstamp",
   "method": "committed daily price inside the reference day's [low, high] widened by 3%",
   "range_tolerance": 0.03,
@@ -112,18 +112,18 @@
     },
     {
       "year": 2026,
-      "days_compared": 330,
+      "days_compared": 357,
       "outside_range": 0,
       "outside_share": 0.0,
-      "median_abs_close_dev_pct": 0.96
+      "median_abs_close_dev_pct": 0.95
     }
   ],
   "fit_sensitivity": {
     "days_substituted": 155,
-    "b_committed": 5.589622,
-    "b_with_bitstamp_substituted": 5.592812,
-    "trend_2030_committed": 350900.69,
-    "trend_2030_with_bitstamp_substituted": 351409.17,
+    "b_committed": 5.57955,
+    "b_with_bitstamp_substituted": 5.582732,
+    "trend_2030_committed": 345975.72,
+    "trend_2030_with_bitstamp_substituted": 346472.78,
     "trend_2030_change_pct": 0.14
   },
   "largest_disagreements": [
