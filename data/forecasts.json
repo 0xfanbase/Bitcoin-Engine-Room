@@ -101,7 +101,13 @@
           "inner_high": 314687.98,
           "floor": 60709.57,
           "ceiling": 795426.67,
-          "outcome": null
+          "outcome": {
+            "actual_date": "2026-12-30",
+            "actual": 48888.0,
+            "miss_factor": 0.3255,
+            "inside_inner": false,
+            "inside_outer": false
+          }
         },
         {
           "horizon_days": 365,
@@ -259,5 +265,5 @@
     }
   ],
   "started": "2026-09-30",
-  "updated_at": "2026-12-29"
+  "updated_at": "2026-12-30"
 }

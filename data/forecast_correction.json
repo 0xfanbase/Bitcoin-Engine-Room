@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T15:21:18Z",
+  "generated_at": "2026-12-30T14:39:24Z",
   "note_path": "pipeline/notes/FORECAST_CLOSED_LOOP_V1.md",
   "ledger_started": "2026-09-30",
-  "ledger_updated_at": "2026-12-29",
+  "ledger_updated_at": "2026-12-30",
   "ledger_entries": 4,
   "status": "active",
   "kappa": 12.0,
@@ -13,9 +13,9 @@
   "max_widen": 0.08,
   "outer_miss_target": 0.2,
   "pooled": {
-    "n": 4,
-    "bias_log10": -0.088273,
-    "widen_log10": 0.05
+    "n": 5,
+    "bias_log10": -0.1,
+    "widen_log10": 0.08
   },
   "horizons": {
     "30": {
@@ -30,10 +30,10 @@
     },
     "90": {
       "horizon_days": 90,
-      "n": 1,
-      "bias_log10": -0.044137,
-      "widen_log10": 0.025,
-      "raw_mean_log_err": -0.493812,
+      "n": 2,
+      "bias_log10": -0.05,
+      "widen_log10": 0.04,
+      "raw_mean_log_err": -0.490663,
       "outer_miss_rate": 1.0,
       "source": "ledger_pooled_prior",
       "active": true
@@ -41,8 +41,8 @@
     "180": {
       "horizon_days": 180,
       "n": 0,
-      "bias_log10": -0.044137,
-      "widen_log10": 0.025,
+      "bias_log10": -0.05,
+      "widen_log10": 0.04,
       "raw_mean_log_err": null,
       "outer_miss_rate": null,
       "source": "ledger_pooled_prior",
@@ -51,8 +51,8 @@
     "365": {
       "horizon_days": 365,
       "n": 0,
-      "bias_log10": -0.044137,
-      "widen_log10": 0.025,
+      "bias_log10": -0.05,
+      "widen_log10": 0.04,
       "raw_mean_log_err": null,
       "outer_miss_rate": null,
       "source": "ledger_pooled_prior",
@@ -61,8 +61,8 @@
     "730": {
       "horizon_days": 730,
       "n": 0,
-      "bias_log10": -0.044137,
-      "widen_log10": 0.025,
+      "bias_log10": -0.05,
+      "widen_log10": 0.04,
       "raw_mean_log_err": null,
       "outer_miss_rate": null,
       "source": "ledger_pooled_prior",
@@ -71,15 +71,15 @@
     "1461": {
       "horizon_days": 1461,
       "n": 0,
-      "bias_log10": -0.044137,
-      "widen_log10": 0.025,
+      "bias_log10": -0.05,
+      "widen_log10": 0.04,
       "raw_mean_log_err": null,
       "outer_miss_rate": null,
       "source": "ledger_pooled_prior",
       "active": true
     }
   },
-  "n_matured_total": 4,
+  "n_matured_total": 5,
   "matured": [
     {
       "issued": "2026-09-30",
@@ -101,6 +101,13 @@
       "target_date": "2026-10-31",
       "log_err": -0.265447,
       "inside_outer": true
+    },
+    {
+      "issued": "2026-10-01",
+      "horizon_days": 90,
+      "target_date": "2026-12-30",
+      "log_err": -0.487514,
+      "inside_outer": false
     },
     {
       "issued": "2026-11-01",
