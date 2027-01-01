@@ -219,7 +219,13 @@
           "inner_high": 310391.81,
           "floor": 59531.42,
           "ceiling": 774854.68,
-          "outcome": null
+          "outcome": {
+            "actual_date": "2027-01-01",
+            "actual": 49014.0,
+            "miss_factor": 0.3314,
+            "inside_inner": false,
+            "inside_outer": false
+          }
         },
         {
           "horizon_days": 90,
@@ -262,8 +268,66 @@
           "outcome": null
         }
       ]
+    },
+    {
+      "issued": "2027-01-01",
+      "price_at_issue": 49014.0,
+      "a": -16.12714,
+      "b": 5.576927,
+      "horizons": [
+        {
+          "horizon_days": 30,
+          "target_date": "2027-01-31",
+          "trend": 149593.09,
+          "inner_low": 76816.5,
+          "inner_high": 314964.45,
+          "floor": 58980.65,
+          "ceiling": 778012.44,
+          "outcome": null
+        },
+        {
+          "horizon_days": 90,
+          "target_date": "2027-04-01",
+          "trend": 157334.47,
+          "inner_low": 80791.73,
+          "inner_high": 331263.73,
+          "floor": 62032.87,
+          "ceiling": 818274.26,
+          "outcome": null
+        },
+        {
+          "horizon_days": 365,
+          "target_date": "2028-01-01",
+          "trend": 197148.8,
+          "inner_low": 101236.5,
+          "inner_high": 415091.78,
+          "floor": 77730.62,
+          "ceiling": 1025342.91,
+          "outcome": null
+        },
+        {
+          "horizon_days": 730,
+          "target_date": "2028-12-31",
+          "trend": 262417.65,
+          "inner_low": 134752.26,
+          "inner_high": 552513.69,
+          "floor": 103464.42,
+          "ceiling": 1364796.96,
+          "outcome": null
+        },
+        {
+          "horizon_days": 1461,
+          "target_date": "2031-01-01",
+          "trend": 446764.08,
+          "inner_low": 229414.7,
+          "inner_high": 940650.41,
+          "floor": 176147.41,
+          "ceiling": 2323556.57,
+          "outcome": null
+        }
+      ]
     }
   ],
   "started": "2026-09-30",
-  "updated_at": "2026-12-31"
+  "updated_at": "2027-01-01"
 }

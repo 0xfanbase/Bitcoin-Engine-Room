@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:50:38Z",
+  "generated_at": "2027-01-01T15:17:17Z",
   "reading": {
-    "as_of": "2026-12-31",
-    "models_generated_at": "2026-12-31T14:50:38Z",
-    "backtest_generated_at": "2026-12-31T14:50:38Z",
-    "spot": 50891.0,
-    "cruise": 145785.95,
-    "deviation_pct": -65.09,
-    "z_score": -1.513,
-    "residual_percentile": 1.54,
+    "as_of": "2027-01-01",
+    "models_generated_at": "2027-01-01T15:17:17Z",
+    "backtest_generated_at": "2027-01-01T15:17:18Z",
+    "spot": 49014.0,
+    "cruise": 145841.32,
+    "deviation_pct": -66.39,
+    "z_score": -1.568,
+    "residual_percentile": 1.44,
     "noise_abs": 0.3,
     "bucket": {
       "z_low": -99.0,
@@ -22,32 +22,32 @@
     },
     "signals": {
       "power_law_z_realtime": {
-        "spearman_vs_fwd_1y": -0.513,
-        "n_months": 156,
+        "spearman_vs_fwd_1y": -0.508,
+        "n_months": 157,
         "first_origin": "2013-01-01",
-        "approx_independent_windows": 12.9
+        "approx_independent_windows": 13.0
       },
       "mayer_multiple": {
-        "spearman_vs_fwd_1y": 0.176,
-        "n_months": 156,
+        "spearman_vs_fwd_1y": 0.182,
+        "n_months": 157,
         "first_origin": "2013-01-01",
-        "approx_independent_windows": 12.9
+        "approx_independent_windows": 13.0
       },
       "wma200_distance": {
-        "spearman_vs_fwd_1y": -0.492,
-        "n_months": 138,
+        "spearman_vs_fwd_1y": -0.483,
+        "n_months": 139,
         "first_origin": "2014-07-01",
-        "approx_independent_windows": 11.4
+        "approx_independent_windows": 11.5
       },
       "price_vs_hashrate_fit": {
-        "spearman_vs_fwd_1y": -0.315,
-        "n_months": 156,
+        "spearman_vs_fwd_1y": -0.319,
+        "n_months": 157,
         "first_origin": "2013-01-01",
-        "approx_independent_windows": 12.9
+        "approx_independent_windows": 13.0
       },
       "fear_greed": {
-        "spearman_vs_fwd_1y": 0.088,
-        "n_months": 94,
+        "spearman_vs_fwd_1y": 0.103,
+        "n_months": 95,
         "first_origin": "2018-03-01",
         "approx_independent_windows": 7.8
       }
@@ -55,36 +55,36 @@
     "horizon_bias": [
       {
         "horizon_days": 365,
-        "trend_bias_pct": -16.6,
-        "trend_mae_factor": 1.997,
-        "random_walk_mae_factor": 2.377,
-        "coverage_outer": 0.8397,
-        "share_below_outer": 0.1474,
-        "share_above_outer": 0.0128,
+        "trend_bias_pct": -17.1,
+        "trend_mae_factor": 2.004,
+        "random_walk_mae_factor": 2.373,
+        "coverage_outer": 0.8344,
+        "share_below_outer": 0.1529,
+        "share_above_outer": 0.0127,
         "approx_independent_windows": 13.0,
-        "n_origins": 156
+        "n_origins": 157
       },
       {
         "horizon_days": 730,
-        "trend_bias_pct": -26.5,
-        "trend_mae_factor": 1.83,
-        "random_walk_mae_factor": 3.129,
-        "coverage_outer": 0.8611,
-        "share_below_outer": 0.1389,
+        "trend_bias_pct": -27.0,
+        "trend_mae_factor": 1.837,
+        "random_walk_mae_factor": 3.118,
+        "coverage_outer": 0.8552,
+        "share_below_outer": 0.1448,
         "share_above_outer": 0.0,
         "approx_independent_windows": 6.0,
-        "n_origins": 144
+        "n_origins": 145
       },
       {
         "horizon_days": 1461,
-        "trend_bias_pct": -24.2,
-        "trend_mae_factor": 1.792,
-        "random_walk_mae_factor": 8.44,
-        "coverage_outer": 0.9,
-        "share_below_outer": 0.1,
+        "trend_bias_pct": -24.8,
+        "trend_mae_factor": 1.804,
+        "random_walk_mae_factor": 8.367,
+        "coverage_outer": 0.8926,
+        "share_below_outer": 0.1074,
         "share_above_outer": 0.0,
         "approx_independent_windows": 2.5,
-        "n_origins": 120
+        "n_origins": 121
       }
     ],
     "short_term_90": {
@@ -96,20 +96,20 @@
     "walkforward_floor": {
       "horizon_days": 365,
       "quantile": 0.025,
-      "n_origins": 156,
-      "offset_log10": -0.732137,
-      "floor_price": 36519.07,
-      "cruise_price": 197086.66,
-      "in_sample_outer_offset_log10": -0.40383,
+      "n_origins": 157,
+      "offset_log10": -0.73179,
+      "floor_price": 36559.83,
+      "cruise_price": 197148.8,
+      "in_sample_outer_offset_log10": -0.404202,
       "note": "2.5th percentile of past 1-year log misses versus the Cruise line, priced off today's Cruise one year out. Fitted on the same walk-forward errors it summarizes. Does not replace Idle or P10."
     },
     "peak_stress": {
       "kind": "median_step_from_closed_era_sigma",
       "closed_era_sigma": [
-        4.0072,
-        3.4369,
+        4.0063,
+        3.4365,
         2.6876,
-        1.8735
+        1.8738
       ],
       "closed_era_dates": [
         "2011-06-11",
@@ -117,12 +117,12 @@
         "2017-12-17",
         "2021-03-14"
       ],
-      "median_step": -0.7493,
-      "stress_sigma": 1.1242,
+      "median_step": -0.7489,
+      "stress_sigma": 1.1249,
       "steps_strictly_down": true,
       "eval_date": "2028-04-15",
-      "cruise_price": 214483.83,
-      "stress_price": 468766.88,
+      "cruise_price": 214377.81,
+      "stress_price": 468808.25,
       "note": "Median step between successive closed-era peak sigmas, applied once to the last closed era and scored on today's fit. A scenario label, not a percentile. A decaying probability band was tested and rejected."
     }
   }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:50:38Z",
-  "data_through": "2026-12-31",
+  "generated_at": "2027-01-01T15:17:18Z",
+  "data_through": "2027-01-01",
   "method": {
     "origins": "first of every month from 2013-01-01, refit on data strictly before each origin",
     "error_unit": "log10(actual / forecast); *_mae_factor = 10^mean|error| (x2.0 = typically off by a factor of 2 either way)",
@@ -10,41 +10,41 @@
   "horizons": [
     {
       "horizon_days": 365,
-      "n_origins": 156,
+      "n_origins": 157,
       "approx_independent_windows": 13.0,
-      "trend_mae_factor": 1.997,
-      "trend_bias_pct": -16.6,
-      "random_walk_mae_factor": 2.377,
-      "coverage_outer": 0.8397,
-      "coverage_inner": 0.6603,
-      "coverage_gaussian_2sigma": 0.9551,
-      "share_below_outer": 0.1474,
-      "share_above_outer": 0.0128
+      "trend_mae_factor": 2.004,
+      "trend_bias_pct": -17.1,
+      "random_walk_mae_factor": 2.373,
+      "coverage_outer": 0.8344,
+      "coverage_inner": 0.6561,
+      "coverage_gaussian_2sigma": 0.9554,
+      "share_below_outer": 0.1529,
+      "share_above_outer": 0.0127
     },
     {
       "horizon_days": 730,
-      "n_origins": 144,
+      "n_origins": 145,
       "approx_independent_windows": 6.0,
-      "trend_mae_factor": 1.83,
-      "trend_bias_pct": -26.5,
-      "random_walk_mae_factor": 3.129,
-      "coverage_outer": 0.8611,
-      "coverage_inner": 0.7847,
-      "coverage_gaussian_2sigma": 0.9444,
-      "share_below_outer": 0.1389,
+      "trend_mae_factor": 1.837,
+      "trend_bias_pct": -27.0,
+      "random_walk_mae_factor": 3.118,
+      "coverage_outer": 0.8552,
+      "coverage_inner": 0.7793,
+      "coverage_gaussian_2sigma": 0.9448,
+      "share_below_outer": 0.1448,
       "share_above_outer": 0.0
     },
     {
       "horizon_days": 1461,
-      "n_origins": 120,
+      "n_origins": 121,
       "approx_independent_windows": 2.5,
-      "trend_mae_factor": 1.792,
-      "trend_bias_pct": -24.2,
-      "random_walk_mae_factor": 8.44,
-      "coverage_outer": 0.9,
-      "coverage_inner": 0.7583,
-      "coverage_gaussian_2sigma": 0.975,
-      "share_below_outer": 0.1,
+      "trend_mae_factor": 1.804,
+      "trend_bias_pct": -24.8,
+      "random_walk_mae_factor": 8.367,
+      "coverage_outer": 0.8926,
+      "coverage_inner": 0.7521,
+      "coverage_gaussian_2sigma": 0.9752,
+      "share_below_outer": 0.1074,
       "share_above_outer": 0.0
     }
   ],
@@ -69,74 +69,74 @@
     },
     {
       "horizon_days": 365,
-      "n_origins": 156,
-      "trend_mae_factor": 1.997,
-      "trend_plus_ar1_mae_factor": 1.977,
-      "random_walk_mae_factor": 2.377,
-      "ar1_coverage_68": 0.6667,
-      "ar1_coverage_95": 0.9615
+      "n_origins": 157,
+      "trend_mae_factor": 2.004,
+      "trend_plus_ar1_mae_factor": 1.982,
+      "random_walk_mae_factor": 2.373,
+      "ar1_coverage_68": 0.6624,
+      "ar1_coverage_95": 0.9618
     }
   ],
   "scenario": [
     {
       "horizon_days": 365,
-      "n_origins": 84,
-      "full_history_mae_factor": 1.591,
-      "full_history_bias_pct": -16.4,
-      "recent_window_mae_factor": 1.753,
-      "recent_window_bias_pct": -11.5
+      "n_origins": 85,
+      "full_history_mae_factor": 1.604,
+      "full_history_bias_pct": -17.4,
+      "recent_window_mae_factor": 1.762,
+      "recent_window_bias_pct": -12.4
     },
     {
       "horizon_days": 730,
-      "n_origins": 72,
-      "full_history_mae_factor": 1.59,
-      "full_history_bias_pct": -16.3,
-      "recent_window_mae_factor": 1.524,
-      "recent_window_bias_pct": -11.3
+      "n_origins": 73,
+      "full_history_mae_factor": 1.606,
+      "full_history_bias_pct": -17.4,
+      "recent_window_mae_factor": 1.534,
+      "recent_window_bias_pct": -12.2
     },
     {
       "horizon_days": 1461,
-      "n_origins": 48,
-      "full_history_mae_factor": 1.585,
-      "full_history_bias_pct": -35.6,
-      "recent_window_mae_factor": 1.999,
-      "recent_window_bias_pct": -36.4
+      "n_origins": 49,
+      "full_history_mae_factor": 1.614,
+      "full_history_bias_pct": -36.8,
+      "recent_window_mae_factor": 2.022,
+      "recent_window_bias_pct": -37.4
     }
   ],
   "signals": [
     {
       "signal": "power_law_z_realtime",
-      "n_months": 156,
+      "n_months": 157,
       "first_origin": "2013-01-01",
-      "spearman_vs_fwd_1y": -0.513,
-      "approx_independent_windows": 12.9
+      "spearman_vs_fwd_1y": -0.508,
+      "approx_independent_windows": 13.0
     },
     {
       "signal": "mayer_multiple",
-      "n_months": 156,
+      "n_months": 157,
       "first_origin": "2013-01-01",
-      "spearman_vs_fwd_1y": 0.176,
-      "approx_independent_windows": 12.9
+      "spearman_vs_fwd_1y": 0.182,
+      "approx_independent_windows": 13.0
     },
     {
       "signal": "wma200_distance",
-      "n_months": 138,
+      "n_months": 139,
       "first_origin": "2014-07-01",
-      "spearman_vs_fwd_1y": -0.492,
-      "approx_independent_windows": 11.4
+      "spearman_vs_fwd_1y": -0.483,
+      "approx_independent_windows": 11.5
     },
     {
       "signal": "price_vs_hashrate_fit",
-      "n_months": 156,
+      "n_months": 157,
       "first_origin": "2013-01-01",
-      "spearman_vs_fwd_1y": -0.315,
-      "approx_independent_windows": 12.9
+      "spearman_vs_fwd_1y": -0.319,
+      "approx_independent_windows": 13.0
     },
     {
       "signal": "fear_greed",
-      "n_months": 94,
+      "n_months": 95,
       "first_origin": "2018-03-01",
-      "spearman_vs_fwd_1y": 0.088,
+      "spearman_vs_fwd_1y": 0.103,
       "approx_independent_windows": 7.8
     }
   ],
@@ -160,10 +160,10 @@
     {
       "z_low": -0.5,
       "z_high": 0.0,
-      "n_months": 36,
+      "n_months": 37,
       "episodes": 9,
-      "median_fwd_1y_pct": 129.8,
-      "share_negative": 0.194
+      "median_fwd_1y_pct": 119.3,
+      "share_negative": 0.216
     },
     {
       "z_low": 0.0,
@@ -268,6 +268,12 @@
       "n": 12,
       "mae_factor": 1.885,
       "bias_pct": -46.9
+    },
+    {
+      "year": 2026,
+      "n": 1,
+      "mae_factor": 3.298,
+      "bias_pct": -69.7
     }
   ],
   "per_origin_1y": [
@@ -1517,6 +1523,14 @@
       "trend": 158105.26,
       "actual": 59703.0,
       "miss_log10": -0.423,
+      "inside_outer": false
+    },
+    {
+      "origin": "2026-01-01",
+      "target": "2027-01-01",
+      "trend": 161619.49,
+      "actual": 49014.0,
+      "miss_log10": -0.5182,
       "inside_outer": false
     }
   ]

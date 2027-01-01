@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:50:38Z",
+  "generated_at": "2027-01-01T15:17:18Z",
   "note_path": "pipeline/notes/FORECAST_CLOSED_LOOP_V1.md",
   "ledger_started": "2026-09-30",
-  "ledger_updated_at": "2026-12-31",
-  "ledger_entries": 4,
+  "ledger_updated_at": "2027-01-01",
+  "ledger_entries": 5,
   "status": "active",
   "kappa": 12.0,
   "min_n_horizon": 3,
@@ -13,18 +13,18 @@
   "max_widen": 0.08,
   "outer_miss_target": 0.2,
   "pooled": {
-    "n": 5,
+    "n": 6,
     "bias_log10": -0.1,
     "widen_log10": 0.08
   },
   "horizons": {
     "30": {
       "horizon_days": 30,
-      "n": 3,
-      "bias_log10": -0.061237,
-      "widen_log10": 0.0,
-      "raw_mean_log_err": -0.306186,
-      "outer_miss_rate": 0.0,
+      "n": 4,
+      "bias_log10": -0.087386,
+      "widen_log10": 0.05,
+      "raw_mean_log_err": -0.349543,
+      "outer_miss_rate": 0.25,
       "source": "ledger_horizon",
       "active": true
     },
@@ -79,7 +79,7 @@
       "active": true
     }
   },
-  "n_matured_total": 5,
+  "n_matured_total": 6,
   "matured": [
     {
       "issued": "2026-09-30",
@@ -115,6 +115,13 @@
       "target_date": "2026-12-01",
       "log_err": -0.386783,
       "inside_outer": true
+    },
+    {
+      "issued": "2026-12-02",
+      "horizon_days": 30,
+      "target_date": "2027-01-01",
+      "log_err": -0.479612,
+      "inside_outer": false
     }
   ],
   "disclaimer": "Shrunk ledger bias / optional band widen from matured published forecasts only. Not a confidence-interval recalibration. Identity when the matured sample is below min_n."

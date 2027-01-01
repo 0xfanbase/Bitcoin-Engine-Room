@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:50:39Z",
+  "generated_at": "2027-01-01T15:17:19Z",
   "result": "WARN",
   "findings": [
     {
@@ -31,7 +31,7 @@
       "check": "forecast_calibration",
       "severity": "WARN",
       "metric": null,
-      "detail": "live ledger: 2 of 5 matured forecasts (40%) landed outside the published Idle-Redline band"
+      "detail": "live ledger: 3 of 6 matured forecasts (50%) landed outside the published Idle-Redline band"
     }
   ]
 }
